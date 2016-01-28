@@ -17,7 +17,7 @@ All the tools were updated in order to match the versions on the target env, whe
 **It appears that this action had no effect on the issue.**
 
 2. Logs were implemented in order to detect data flow of the request and a way response was generating.
-**This helped narrowing down the issue to the `route -> mongodb` communicaton **
+**This helped narrowing down the issue to the `route -> mongodb` communicaton**
 
 3. Query profiling was enabled on mongo in order to see what kind of query came to mongo.
 **This helped to detect that inappropriate query was coming to mongo - query was containing `geo` param even though it was not given**
