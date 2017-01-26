@@ -1,6 +1,0 @@
-- neo4j: 2.3.x
-- mongodb: 3.2.x
-- redis: 3.0.x
-- node: 4.2.x
-- npm: 3.7.x
-- java: 1.8.x
