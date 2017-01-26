@@ -158,7 +158,7 @@ Here I will list types that have not quite intuitive names:
   // This property is used to indicate version of entity in which
   // this entity NOT exists anymore (was deleted) OR exists as a newer version (was updated).
   // Corresponds to TRANSACTION creation time.
-  to: {type: Number, required: true, 'default': constants.MAX_VERSION},
+  to: {type: Number, required: true, 'default': MAX_VERSION},
 
   // 10.
   // Dataset to which entity belongs
