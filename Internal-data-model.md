@@ -4,7 +4,7 @@
 
 Here I will list types that have not quite intuitive names:
 - `Mixed` this type means that field having it might contain any value
-- `ObjectId` this type means that field contains reference to the document in the other collection of documents.
+- `ObjectId` this type means that field contains a reference to the document in the other collection of documents.
 - `{}` - means that field contains set of key-value pairs as a value
 
 ## Concepts
@@ -13,7 +13,7 @@ Here I will list types that have not quite intuitive names:
 {
   // 1.
   // Unique identifier of the concept inside of WS and per dataset.
-  // Corresponds to cell in DDF csv file under concepts `primaryKey` column.
+  // Corresponds to the cell in DDF csv file under concepts `primaryKey` column.
   gid: {type: String, match: /^[a-z0-9_]*$/, required: true},
 
   // 2.
@@ -38,7 +38,7 @@ Here I will list types that have not quite intuitive names:
   properties: {},
 
   // 6.
-  // Here are stored found translations in a format { [LANGUAGE]: { TRANSALATIONS_DICTIONARY } }
+  // Found translations are stored here in a { [LANGUAGE]: { TRANSALATIONS_DICTIONARY } } format 
   languages: {},
 
   // 7.
@@ -51,8 +51,8 @@ Here I will list types that have not quite intuitive names:
   from: {type: Number, required: true},
 
   // 9.
-  // This property is used to indicate version of dataset in which
-  // this concept NOT exists anymore (was deleted) OR exists as a newer version (was updated).
+  // This property is used to indicate a version of the dataset in which
+  // this concept does NOT exist anymore (was deleted) OR exists as a newer version (was updated).
   // Corresponds to TRANSACTION creation time.
   to: {type: Number, required: true, default: MAX_VERSION},
 
@@ -75,7 +75,7 @@ Here I will list types that have not quite intuitive names:
   sources: [{type: String, required: true}],
 
   // 3.
-  // This property contains refernce to concept to which datapoint belongs.
+  // This property contains a reference to concept to which datapoint belongs.
   // Measure is a bit misleading name, cause technically not datapoints might belong not only to measures
   measure: {type: ObjectId, ref: 'Concepts', required: true},
 
@@ -88,7 +88,7 @@ Here I will list types that have not quite intuitive names:
   dimensionsConcepts: [{type: ObjectId, ref: 'Concepts'}],
 
   // 6.
-  // This field contain row from which datapoint was imported in a form of Javascript object or simply dictionary.
+  // This field contains row from which datapoint was imported in a form of Javascript object or simple dictionary.
   properties: {},
 
   // 7.
@@ -101,8 +101,8 @@ Here I will list types that have not quite intuitive names:
   from: {type: Number, required: true},
 
   // 9.
-  // This property is used to indicate version of dataset in which
-  // this datapoint NOT exists anymore (was deleted) OR exists as a newer version (was updated).
+  // This property is used to indicate a version of the dataset in which
+  // datapoint does NOT exist anymore (was deleted) OR exists as a newer version (was updated).
   // Corresponds to TRANSACTION creation time.
   to: {type: Number, required: true, 'default': MAX_VERSION},
 
@@ -134,7 +134,7 @@ Here I will list types that have not quite intuitive names:
   sources: [{type: String, required: true}],
 
   // 4.
-  // This field contain row from which entity was imported in a form of Javascript object or simply dictionary.
+  // This field contains row from which entity was imported in a form of Javascript object or simply dictionary.
   properties: {},
 
   // 5.
@@ -155,8 +155,8 @@ Here I will list types that have not quite intuitive names:
   from: {type: Number, required: true},
   
   // 9.
-  // This property is used to indicate version of entity in which
-  // this entity NOT exists anymore (was deleted) OR exists as a newer version (was updated).
+  // This property is used to indicate a version of the entity in which
+  // this entity does NOT exist anymore (was deleted) OR exists as a newer version (was updated).
   // Corresponds to TRANSACTION creation time.
   to: {type: Number, required: true, 'default': MAX_VERSION},
 
@@ -171,7 +171,7 @@ Here I will list types that have not quite intuitive names:
 ```javascript
 {
   // 1.
-  // If the object represented by this model contains in key field 2 or more elements then this object describes datapoint
+  // If the object represented by this model contains 2 or more elements in key field then this object describes datapoint
   // If key contains only one element and this element equals to 'concept' string then it describes concept
   // Otherwise it describes entity
   key: [{type: String, required: true}],
@@ -189,7 +189,7 @@ Here I will list types that have not quite intuitive names:
   keyOriginIds: [{type: ObjectId, ref: 'Concepts'}],
 
   // 5.
-  // This is internal WS field for faster searching concepts corresponding to schema's мфдгу
+  // This is internal WS field for faster searching concepts corresponding to schema's value
   valueOriginId: {type: ObjectId, ref: 'Concepts'},
 
   // 6.
