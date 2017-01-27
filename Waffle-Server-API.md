@@ -62,7 +62,7 @@ As a body for this post request - DDFQL should be sent with `Content-Type` set a
 
 Response is the same as in `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`
 
-## Waffle Server Import CLI
+## [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli)
 
 - POST `/api/ddf/cli/authenticate`
 
