@@ -85,8 +85,8 @@ In case of the unsuccessful request following response will be sent:
 
 ```json
 {
-  success: false,
-  error: ${ERROR_MESSAGE}
+  "success": false,
+  "error": "${ERROR_MESSAGE}"
 }
 ```
 
