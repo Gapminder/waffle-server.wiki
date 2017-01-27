@@ -1,4 +1,4 @@
-# WS data model consists of the following schemas: 
+# WS data model (the only part that corresponds to DDF representation) consists of the following schemas: 
 
 ## Types
 
