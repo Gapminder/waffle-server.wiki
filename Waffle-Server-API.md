@@ -1,6 +1,6 @@
 # Waffle Server API
 
-In this chapter wherever you'll stumbled upon notation that looks like that `${SOME_TEXT}` - it means that this is a placeholder and it should be substituted with real value.
+In this chapter wherever you'll stumbled upon notation that looks like that `${SOME_TEXT}` - it means that this is a placeholder and its real value should be either set by user or WS itself.
 
 ## [DDFQL](https://docs.google.com/document/d/1olFm-XXjWxQ4LrTCfM42an6LbjbIgnt__V1DZxSmnuQ/edit#)
 
@@ -61,3 +61,36 @@ Response is the same as in `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`
 As a body for this post request - DDFQL should be sent with `Content-Type` set as `application/json`
 
 Response is the same as in `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`
+
+## Waffle Server Import CLI
+
+- POST `/api/ddf/cli/authenticate`
+
+In the request body following parameters should be present
+  - email
+  - password
+
+In case of the successful request following response will be sent:
+
+```json
+{
+  success: true,
+  data: {
+    token: "${TOKEN_VALUE}"
+  }
+}
+```
+
+In case of the unsuccessful request following response will be sent:
+
+```json
+{
+  success: false,
+  error: ${ERROR_MESSAGE}
+}
+```
+
+-------
+- GET `/api/ddf/cli/prestored-queries?waffle-server-token=${AUTH_TOKEN}`
+
+Returns 
