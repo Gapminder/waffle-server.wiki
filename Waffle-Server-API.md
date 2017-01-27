@@ -74,9 +74,9 @@ In case of the successful request following response will be sent:
 
 ```json
 {
-  success: true,
-  data: {
-    token: "${TOKEN_VALUE}"
+  "success": true,
+  "data": {
+    "token": "${TOKEN_VALUE}"
   }
 }
 ```
