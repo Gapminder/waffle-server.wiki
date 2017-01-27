@@ -39,7 +39,7 @@ Dataset and version choosing algorithm:
  - If only `dataset` was given - then latest successfully applied version of this dataset will be used
  - If only `version` was given - then `dataset` will be inferred by this `version` and used for querying.
  - If `dataset` and `version` were given - then they will be used for query execution.
- - If `dataset` or `version` given were not found then error is generated with message explaining it.
+ - If `dataset` or `version` sent by the user were not found then error is generated with message explaining it.
 
 Only successfully applied versions can be queried.
 
@@ -69,8 +69,8 @@ Response is the same as in `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`
 This route is used for user authentication in WS and generates expirable authentication token (token's time to live is 1 hour).
 
 In the request body following parameters should be present
-  - email
-  - password
+  - **email**
+  - **password**
 
 In case of the successful request following response will be sent:
 
@@ -95,7 +95,7 @@ In case of the unsuccessful request following response will be sent:
 -------
 - GET `/api/ddf/cli/prestored-queries?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 This route is used for getting all available for the current user datasets with their versions.
 
@@ -108,7 +108,7 @@ In case of the successful request following response will be sent:
     {
       "createdAt": "${TIME_OF_DATASET_CREATION}",
       "datasetName": "${NAME_OF_THE_DATASET}",
-      "githubUrl": "${URL_TO_DATASET_REPO_ON_GITHUB}",
+      "githubUrl": "${URL_TO_DATASET_REPO_ON_GITHUB_IN_SSH_FORMAT}",
       "version": "${COMMIT_WHICH_CAN_BE_QUERIED_ON_WS_FOR_THIS_DATASET}",
       "isDefault": "${IS_THIS_DATASET_DEFAULT}"
     },
@@ -130,7 +130,10 @@ In case of the unsuccessful request following response will be sent:
 
 - GET `/api/ddf/cli/git-commits-list?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
+
+In the request query following parameters should be present
+  - **github** - github url in ssh format
 
 This route gets available commits for repo url (repo url should be in the ssh format).
 
@@ -158,12 +161,12 @@ In case of the unsuccessful request following response will be sent:
 
 - GET `/api/ddf/cli/commit-of-latest-dataset-version?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Serves metadata regarding latest dataset version
 
 Following parameters should be provided in the query
-  - github - github url in ssh format
+  - **github** - github url in ssh format
 
 In case of the successful request following response will be sent:
 
@@ -191,12 +194,12 @@ In case of the unsuccessful request following response will be sent:
 
 - GET `/api/ddf/cli/transactions/latest/status?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Gives information about latest transaction performed for the given dataset
 
 Following parameters should be provided in the query
-  - datasetName - name of the dataset like `open-numbers/ddf--gapminder--systema_globalis`
+  - **datasetName** - name of the dataset like `open-numbers/ddf--gapminder--systema_globalis`
 
 In case of the successful request following response will be sent:
 
@@ -234,7 +237,7 @@ In case of the successful request following response will be sent:
 
 - GET `/api/ddf/cli/datasets/private?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Fetches all available private datasets (only successfully imported)
 
@@ -266,7 +269,7 @@ In case of the unsuccessful request following response will be sent:
 
 - GET `/api/ddf/cli/datasets/removable?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Fetches all datasets available for removal (only successfully imported and not default)
 
@@ -298,7 +301,7 @@ In case of the unsuccessful request following response will be sent:
 
 - GET `/api/ddf/cli/datasets/inProgress?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Fetches all datasets that are currently being imported, updated or removed
 
@@ -330,14 +333,14 @@ In case of the unsuccessful request following response will be sent:
 
 - POST `/api/ddf/cli/update-incremental?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Starts dataset incremental update operation.
 
 Following parameters should be provided in the request body
-  - hashFrom - from which hash commit update should be started
-  - hashTo - to which hash commit dataset should be updated
-  - github - url to dataset github repo in the ssh format
+  - **hashFrom** - from which hash commit update should be started
+  - **hashTo** - to which hash commit dataset should be updated
+  - **github** - url to dataset github repo in the ssh format
 
 In case of the successful request only status code 200 will be sent - cause this operation is non blocking and happens in the background
 
@@ -354,14 +357,14 @@ In case of the unsuccessful request following response will be sent:
 
 - POST `/api/ddf/cli/import-dataset?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Starts dataset importing operation.
 
 Following parameters should be provided in the request body
-  - commit - from which hash commit importing should be started
-  - github - url to dataset github repo in the ssh format
-  - repoType (optional, "public" by default) - url to dataset github repo in the ssh format
+  - **commit** - from which hash commit importing should be started
+  - **github** - url to dataset github repo in the ssh format
+  - **repoType** (optional, "public" by default) - url to dataset github repo in the ssh format
 
 In case of the successful request only status code 200 will be sent - cause this operation is non blocking and happens in the background
 
@@ -378,12 +381,12 @@ In case of the unsuccessful request following response will be sent:
 
 - POST `/api/ddf/cli/remove-dataset?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Starts dataset removing operation.
 
 Following parameters should be provided in the request body
-  - datasetName - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
+  - **datasetName** - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
 
 In case of the successful request only status code 200 will be sent - cause this operation is non blocking and happens in the background
 
@@ -400,12 +403,12 @@ In case of the unsuccessful request following response will be sent:
 
 - POST `/api/ddf/cli/transactions/latest/rollback?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Starts dataset rollback operation. Which removes all the changes that were done by the latest failed transaction.
 
 Following parameters should be provided in the request body
-  - datasetName - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
+  - **datasetName** - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
 
 In case of the successful request following response will be sent:
 
@@ -429,14 +432,16 @@ In case of the unsuccessful request following response will be sent:
 
 - POST `/api/ddf/cli/datasets/default?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Sets the default dataset, which will be used by default to serve data in response to DDFQL queries.
 If no default dataset is set and no dataset in DDFQL query - then error is generated.
-Every change of the default dataset cause cache invalidation on WS.
+Every change of the default dataset causes cache invalidation on WS.
+There should be only one default dataset.
 
 Following parameters should be provided in the request body
-  - datasetName - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
+  - **datasetName** - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
+  - **commit** - version of dataset that should be considered default
 
 In case of the successful request following response will be sent:
 
@@ -464,13 +469,13 @@ In case of the unsuccessful request following response will be sent:
 
 - POST `/api/ddf/cli/datasets/accessToken?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
-Generates access token for private dataset. In case of couple subsequent generations on the same dataset. Previous token will be overwritten.
-Only with this token private datasets could be accessed.
+Generates access token for private dataset. In case of couple subsequent generations on the same dataset, previous token will be overwritten.
+Only with this token user is able to access private datasets.
 
 Following parameters should be provided in the request body
-  - datasetName - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
+  - **datasetName** - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
 
 In case of the successful request following response will be sent:
 
@@ -496,7 +501,7 @@ In case of the unsuccessful request following response will be sent:
 
 - POST `/api/ddf/cli/cache/clean?waffle-server-token=${AUTH_TOKEN}`
 
-${AUTH_TOKEN} is a token acquired from  `/api/ddf/cli/authenticate`
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Cleans cache on WS. Cache will be cleaned globally (for all datasets available).
 
@@ -523,10 +528,10 @@ In case of the unsuccessful request following response will be sent:
 - POST `/api/development/populate-documents`
 
 Following parameters should be provided in the request body
-  - datasetName - Name from which data should be fetched
-  - commit - version of given dataset
-  - collection - to which collection query should be sent
-  - query - query from which response should be populated. By 'populated' I mean substitute links to other collection with actual objects from them. Only ONE level deep.
+  - **datasetName** - Name from which data should be fetched
+  - **commit** - version of given dataset
+  - **collection** - to which collection query should be sent
+  - **query** - query from which response should be populated. By 'populated' I mean substitute links to other collection with actual objects from them. Only ONE level deep.
 
 In case of the successful request following response will be sent:
 
