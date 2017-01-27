@@ -4,7 +4,7 @@ In this chapter wherever you'll stumbled upon notation that looks like that `${S
 
 ## [DDFQL](https://docs.google.com/document/d/1olFm-XXjWxQ4LrTCfM42an6LbjbIgnt__V1DZxSmnuQ/edit#)
 
-- GET `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`
+- **GET** `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`
 
 Inside of DDFQL_QUERY_IN_URLON you can specify format in which you want to get a response. By default `wsJson` is used.
 Available formats:
@@ -50,13 +50,13 @@ Every successful request will be stored for the future WS warmup. But it is not 
 
 ------
 
-- GET `/api/ddf/ql?$query={DDFQL_QUERY_IN_ENCODED_JSON}`
+- **GET** `/api/ddf/ql?$query={DDFQL_QUERY_IN_ENCODED_JSON}`
 
 Response is the same as in `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`
 
 ------
 
-- POST `/api/ddf/ql`
+- **POST** `/api/ddf/ql`
 
 As a body for this post request - DDFQL should be sent with `Content-Type` set as `application/json`
 
@@ -64,7 +64,7 @@ Response is the same as in `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`
 
 ## [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli)
 
-- POST `/api/ddf/cli/authenticate`
+- **POST** `/api/ddf/cli/authenticate`
 
 This route is used for user authentication in WS and generates expirable authentication token (token's time to live is 1 hour).
 
@@ -93,7 +93,7 @@ In case of the unsuccessful request following response will be sent:
 ```
 
 -------
-- GET `/api/ddf/cli/prestored-queries?waffle-server-token=${AUTH_TOKEN}`
+- **GET** `/api/ddf/cli/prestored-queries?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -128,7 +128,7 @@ In case of the unsuccessful request following response will be sent:
 
 -------
 
-- GET `/api/ddf/cli/git-commits-list?waffle-server-token=${AUTH_TOKEN}`
+- **GET** `/api/ddf/cli/git-commits-list?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -159,7 +159,7 @@ In case of the unsuccessful request following response will be sent:
 
 -----
 
-- GET `/api/ddf/cli/commit-of-latest-dataset-version?waffle-server-token=${AUTH_TOKEN}`
+- **GET** `/api/ddf/cli/commit-of-latest-dataset-version?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -192,7 +192,7 @@ In case of the unsuccessful request following response will be sent:
 
 -----
 
-- GET `/api/ddf/cli/transactions/latest/status?waffle-server-token=${AUTH_TOKEN}`
+- **GET** `/api/ddf/cli/transactions/latest/status?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -235,7 +235,7 @@ In case of the successful request following response will be sent:
 
 ------
 
-- GET `/api/ddf/cli/datasets/private?waffle-server-token=${AUTH_TOKEN}`
+- **GET** `/api/ddf/cli/datasets/private?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -267,7 +267,7 @@ In case of the unsuccessful request following response will be sent:
 
 ------
 
-- GET `/api/ddf/cli/datasets/removable?waffle-server-token=${AUTH_TOKEN}`
+- **GET** `/api/ddf/cli/datasets/removable?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -299,7 +299,7 @@ In case of the unsuccessful request following response will be sent:
 
 ------
 
-- GET `/api/ddf/cli/datasets/inProgress?waffle-server-token=${AUTH_TOKEN}`
+- **GET** `/api/ddf/cli/datasets/inProgress?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -331,7 +331,7 @@ In case of the unsuccessful request following response will be sent:
 
 ------
 
-- POST `/api/ddf/cli/update-incremental?waffle-server-token=${AUTH_TOKEN}`
+- **POST** `/api/ddf/cli/update-incremental?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -355,7 +355,7 @@ In case of the unsuccessful request following response will be sent:
 
 ------
 
-- POST `/api/ddf/cli/import-dataset?waffle-server-token=${AUTH_TOKEN}`
+- **POST** `/api/ddf/cli/import-dataset?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -379,7 +379,7 @@ In case of the unsuccessful request following response will be sent:
 
 ------
 
-- POST `/api/ddf/cli/remove-dataset?waffle-server-token=${AUTH_TOKEN}`
+- **POST** `/api/ddf/cli/remove-dataset?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -401,7 +401,7 @@ In case of the unsuccessful request following response will be sent:
 
 ------
 
-- POST `/api/ddf/cli/transactions/latest/rollback?waffle-server-token=${AUTH_TOKEN}`
+- **POST** `/api/ddf/cli/transactions/latest/rollback?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -430,7 +430,7 @@ In case of the unsuccessful request following response will be sent:
 
 ------
 
-- POST `/api/ddf/cli/datasets/default?waffle-server-token=${AUTH_TOKEN}`
+- **POST** `/api/ddf/cli/datasets/default?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -467,7 +467,7 @@ In case of the unsuccessful request following response will be sent:
 
 ------
 
-- POST `/api/ddf/cli/datasets/accessToken?waffle-server-token=${AUTH_TOKEN}`
+- **POST** `/api/ddf/cli/datasets/accessToken?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -499,7 +499,7 @@ In case of the unsuccessful request following response will be sent:
 
 ------
 
-- POST `/api/ddf/cli/cache/clean?waffle-server-token=${AUTH_TOKEN}`
+- **POST** `/api/ddf/cli/cache/clean?waffle-server-token=${AUTH_TOKEN}`
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
@@ -525,7 +525,7 @@ In case of the unsuccessful request following response will be sent:
 
 ## Development Waffle Server API
 
-- POST `/api/development/populate-documents`
+- **POST** `/api/development/populate-documents`
 
 Following parameters should be provided in the request body
   - **datasetName** - Name from which data should be fetched
