@@ -1,12 +1,12 @@
 # Waffle Server API
 
-In this chapter wherever you'll stumbled upon notation that looks like that `${SOME_TEXT}` - it means that this is a placeholder and its real value should be either set by user or WS itself.
+In this chapter wherever you'll stumble upon notation that looks like `${SOME_TEXT}` - it means that this is a placeholder and its real value should be either set by the user or WS itself.
 
 ## [DDFQL](https://docs.google.com/document/d/1olFm-XXjWxQ4LrTCfM42an6LbjbIgnt__V1DZxSmnuQ/edit#)
 
 - **GET** `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`
 
-Inside of DDFQL_QUERY_IN_URLON you can specify format in which you want to get a response. By default `wsJson` is used.
+Inside of DDFQL_QUERY_IN_URLON, you can specify the format in which you want to get a response. By default `wsJson` is used.
 Available formats:
  1. `wsJson`
  1. `csv`
@@ -27,26 +27,26 @@ Response comes in `wsJson` format
 
 ```
 You can extend DDFQL query with following properties:
- 1. `dataset` - takes value of dataset name that should be queried. Example: `open-numbers/ddf--gapminder--systema_globalis#stage`. Where:
-       - `open-numbers` is github account name
-       - `ddf--gapminder--systema_globalis` - repo name
+ 1. `dataset` - takes a value of dataset name that should be queried. Example: `open-numbers/ddf--gapminder--systema_globalis#stage`. Where:
+       - `open-numbers` is GitHub account name;
+       - `ddf--gapminder--systema_globalis` - repo name;
        - `#stage` is a branch name (though it is optional and by default `master` branch is considered).
- 1. `version` - takes value of dataset repository commit. This commit can be chosen only if dataset was imported at this commit or updated to this commit.
+ 1. `version` - takes a value of dataset repository commit. This commit can be chosen only if the dataset was imported at this commit or updated to this commit.
  1. `format` - takes values described above (`wsJson`, `csv`)
 
 Dataset and version choosing algorithm:
- - If no `dataset` nor `version` were given - then `default` dataset with according version will be used for data serving
- - If only `dataset` was given - then latest successfully applied version of this dataset will be used
- - If only `version` was given - then `dataset` will be inferred by this `version` and used for querying.
- - If `dataset` and `version` were given - then they will be used for query execution.
- - If `dataset` or `version` sent by the user were not found then error is generated with message explaining it.
+ - If no `dataset` nor `version` were given - then `default` dataset with according version will be used for data serving;
+ - If only `dataset` was given - then latest successfully applied version of this dataset will be used;
+ - If only `version` was given - then `dataset` will be inferred by this `version` and used for querying;
+ - If `dataset` and `version` were given - then they will be used for query execution;
+ - If `dataset` or `version` sent by the user were not found then error is generated with message explaining it;
 
 Only successfully applied versions can be queried.
 
 Every successful request will be stored for the future WS warmup. But it is not enough for it to be successful in order to be saved for warmup. Apart from that it:
-  - should not have `dataset` property in DDFQL query
-  - should not have `version` property in DDFQL query
-  - should not have `format` property in DDFQL query
+  - should not have `dataset` property in DDFQL query;
+  - should not have `version` property in DDFQL query;
+  - should not have `format` property in DDFQL query;
 
 ------
 
@@ -72,7 +72,7 @@ In the request body following parameters should be present
   - **email**
   - **password**
 
-In case of the successful request following response will be sent:
+In the case of a successful request, following response will be sent:
 
 ```json
 {
@@ -83,7 +83,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of an unsuccessful request, following response will be sent:
 
 ```json
 {
@@ -97,9 +97,9 @@ In case of the unsuccessful request following response will be sent:
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
-This route is used for getting all available for the current user datasets with their versions.
+This route is used for getting all available datasets for the current user with their versions.
 
-In case of the successful request following response will be sent:
+In the case of a successful request, following response will be sent:
 
 ```json
 {
@@ -117,7 +117,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of an unsuccessful request following response will be sent:
 
 ```json
 {
@@ -133,11 +133,11 @@ In case of the unsuccessful request following response will be sent:
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 In the request query following parameters should be present
-  - **github** - github url in ssh format
+  - **github** - GitHub url in ssh format
 
-This route gets available commits for repo url (repo url should be in the ssh format).
+This route gets available commits for repo URL (repo URL should be in the ssh format).
 
-In case of the successful request following response will be sent:
+In the case of a successful request, following response will be sent:
 
 ```json
 {
@@ -148,7 +148,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of an  unsuccessful request, following response will be sent:
 
 ```json
 {
@@ -165,10 +165,10 @@ In case of the unsuccessful request following response will be sent:
 
 Serves metadata regarding latest dataset version
 
-Following parameters should be provided in the query
-  - **github** - github url in ssh format
+Following parameters should be provided within the query
+  - **github** - GitHub URL in ssh format;
 
-In case of the successful request following response will be sent:
+In the case of a successful request, following response will be sent:
 
 ```json
 {
@@ -181,7 +181,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of an unsuccessful request following response will be sent:
 
 ```json
 {
@@ -196,12 +196,12 @@ In case of the unsuccessful request following response will be sent:
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
-Gives information about latest transaction performed for the given dataset
+Gives information about latest transaction performed for the given dataset.
 
-Following parameters should be provided in the query
+Following parameters should be provided within the query
   - **datasetName** - name of the dataset like `open-numbers/ddf--gapminder--systema_globalis`
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
   ```json
   {
@@ -224,7 +224,7 @@ In case of the successful request following response will be sent:
   ```
   `${STATUS_OF_TRANSACTION}` might have either __Completed__ or __In progress__ value
 
-  In case of the unsuccessful request following response will be sent:
+  In the case of the unsuccessful request following response will be sent:
 
   ```json
   {
@@ -241,7 +241,7 @@ In case of the successful request following response will be sent:
 
 Fetches all available private datasets (only successfully imported)
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
 ```json
 {
@@ -256,7 +256,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of the unsuccessful request following response will be sent:
 
 ```json
 {
@@ -273,7 +273,7 @@ In case of the unsuccessful request following response will be sent:
 
 Fetches all datasets available for removal (only successfully imported and not default)
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
 ```json
 {
@@ -288,7 +288,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of the unsuccessful request following response will be sent:
 
 ```json
 {
@@ -305,7 +305,7 @@ In case of the unsuccessful request following response will be sent:
 
 Fetches all datasets that are currently being imported, updated or removed
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
 ```json
 {
@@ -320,7 +320,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of the unsuccessful request following response will be sent:
 
 ```json
 {
@@ -334,12 +334,12 @@ In case of the unsuccessful request following response will be sent:
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
-Returns a stats object that contains information on how many concepts, entities and datapoints were already removed from a requested dataset that is being removed.
+Returns a stats object that contains information on how many concepts, entities, and datapoints were already removed from a requested dataset that is being removed.
 
 Following parameters should be provided in the query
   - **datasetName** - name of the dataset like `open-numbers/ddf--gapminder--systema_globalis`
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
 ```json
 {
@@ -352,7 +352,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of the unsuccessful request following response will be sent:
 
 ```json
 {
@@ -370,13 +370,13 @@ In case of the unsuccessful request following response will be sent:
 Starts dataset incremental update operation.
 
 Following parameters should be provided in the request body
-  - **hashFrom** - from which hash commit update should be started
-  - **hashTo** - to which hash commit dataset should be updated
-  - **github** - url to dataset github repo in the ssh format
+  - **hashFrom** - from which hash commit update should be started;
+  - **hashTo** - to which hash commit dataset should be updated;
+  - **github** - url to dataset GitHub repo in the ssh format;
 
-In case of the successful request only status code 200 will be sent - cause this operation is non blocking and happens in the background
+In case of the successful request, only 'status code 200' will be sent - cause this operation is non-blocking and happens in the background
 
-In case of the unsuccessful request following response will be sent:
+In the case of the unsuccessful request following response will be sent:
 
 ```json
 {
@@ -398,9 +398,9 @@ Following parameters should be provided in the request body
   - **github** - url to dataset github repo in the ssh format
   - **repoType** (optional, "public" by default) - url to dataset github repo in the ssh format
 
-In case of the successful request only status code 200 will be sent - cause this operation is non blocking and happens in the background
+In the case of the successful request, only 'status code 200' will be sent - cause this operation is non-blocking and happens in the background.
 
-In case of the unsuccessful request following response will be sent:
+In the case of the unsuccessful request following response will be sent:
 
 ```json
 {
@@ -420,9 +420,9 @@ Starts dataset removing operation.
 Following parameters should be provided in the request body
   - **datasetName** - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
 
-In case of the successful request only status code 200 will be sent - cause this operation is non blocking and happens in the background
+In the case of the successful request, only 'status code 200' will be sent - cause this operation is non-blocking and happens in the background.
 
-In case of the unsuccessful request following response will be sent:
+In the case of the unsuccessful request following response will be sent:
 
 ```json
 {
@@ -437,12 +437,12 @@ In case of the unsuccessful request following response will be sent:
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
-Starts dataset rollback operation. Which removes all the changes that were done by the latest failed transaction.
+Starts dataset rollback operation, which removes all the changes that were done by the latest failed transaction.
 
 Following parameters should be provided in the request body
   - **datasetName** - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
 ```json
 {
@@ -451,7 +451,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of an unsuccessful request following response will be sent:
 
 ```json
 {
@@ -467,15 +467,15 @@ In case of the unsuccessful request following response will be sent:
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
 Sets the default dataset, which will be used by default to serve data in response to DDFQL queries.
-If no default dataset is set and no dataset in DDFQL query - then error is generated.
+If no default dataset is set and there is no dataset in DDFQL query - then an error is generated.
 Every change of the default dataset causes cache invalidation on WS.
 There should be only one default dataset.
 
-Following parameters should be provided in the request body
-  - **datasetName** - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
-  - **commit** - version of dataset that should be considered default
+Following parameters should be provided in the request body:
+  - **datasetName** - name of the imported dataset in the following format `open-numbers/ddf--gapminder--systema_globalis`;
+  - **commit** - version of dataset that should be considered default;
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
 ```json
 {
@@ -488,7 +488,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of an unsuccessful request following response will be sent:
 
 ```json
 {
@@ -503,13 +503,13 @@ In case of the unsuccessful request following response will be sent:
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
-Generates access token for private dataset. In case of couple subsequent generations on the same dataset, previous token will be overwritten.
-Only with this token user is able to access private datasets.
+Generates access token for a private dataset. In case, if there are a  couple of subsequent generations on the same dataset, the previous token will be overwritten.
+Only with this token user will be able to access private datasets.
 
 Following parameters should be provided in the request body
   - **datasetName** - name of the imported dataset in a format like `open-numbers/ddf--gapminder--systema_globalis`
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
 ```json
 {
@@ -520,7 +520,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of an unsuccessful request following response will be sent:
 
 ```json
 {
@@ -535,9 +535,9 @@ In case of the unsuccessful request following response will be sent:
 
 `${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
 
-Cleans cache on WS. Cache will be cleaned globally (for all datasets available).
+Cleans cache on WS. The cache will be cleaned globally (for all datasets available).
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
 ```json
 {
@@ -546,7 +546,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of an unsuccessful request following response will be sent:
 
 ```json
 {
@@ -565,7 +565,7 @@ Following parameters should be provided in the request body
   - **collection** - to which collection query should be sent
   - **query** - query from which response should be populated. By 'populated' I mean substitute links to other collection with actual objects from them. Only ONE level deep.
 
-In case of the successful request following response will be sent:
+In the case of the successful request following response will be sent:
 
 ```json
 {
@@ -574,7 +574,7 @@ In case of the successful request following response will be sent:
 }
 ```
 
-In case of the unsuccessful request following response will be sent:
+In the case of an unsuccessful request following response will be sent:
 
 ```json
 {
