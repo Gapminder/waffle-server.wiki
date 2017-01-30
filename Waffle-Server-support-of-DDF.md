@@ -1,1 +1,9 @@
-TDB
+Currently Waffle Server (WS) doesn't support all the features described in [DDF spec](https://docs.google.com/document/d/1wQ9hp3OoLKE3oor2TtSxXx4QMkEqEtoEYDfzQASfA6E)
+
+So it will be easy to describe what kind of features WS cannot infer from DDF dataset. They are following:
+
+- Only __entities__ can be used as __dimensions__ in datapoints
+- WS doesn't support [variables](https://docs.google.com/document/d/1olFm-XXjWxQ4LrTCfM42an6LbjbIgnt__V1DZxSmnuQ/edit#heading=h.em28ue3m1srg) in __schema queries__ ([another piece of info on topic](https://docs.google.com/document/d/1olFm-XXjWxQ4LrTCfM42an6LbjbIgnt__V1DZxSmnuQ/edit#heading=h.8xuxbz14b6wn))
+- WS doesn't support [aliases](https://docs.google.com/document/d/1olFm-XXjWxQ4LrTCfM42an6LbjbIgnt__V1DZxSmnuQ/edit#heading=h.le7xcq9yoz4g) in __schema queries__
+- WS only supports [functions](https://docs.google.com/document/d/1olFm-XXjWxQ4LrTCfM42an6LbjbIgnt__V1DZxSmnuQ/edit#heading=h.ommbp1rse4zb) on __value__ and doesn't on __key__ in __schema queries__
+- WS doesn't support DDFQL [shortcuts](https://docs.google.com/document/d/1olFm-XXjWxQ4LrTCfM42an6LbjbIgnt__V1DZxSmnuQ/edit#heading=h.t6ch4dfs58sm)
