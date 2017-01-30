@@ -1,22 +1,18 @@
-You could flexible change the logging level and transports when necessary.
+You could flexibly change a logging level when necessary.
 
 **Example**
-`NODE_ENV=development LOG_LEVEL=error LOG_TRANSPORTS=console,file node ./server.js`
+`NODE_ENV=development LOG_LEVEL=error node ./server.js`
 
 **Default values**
 
 - _local:_
-  * log level: info
-  * log transport: console, file
+  * log level: debug
 
 - _development:_
   * log level: info
-  * log transport: console
 
 - _stage:_
   * log level: warn
-  * log transport: file
 
 - _production:_
   * log level: error
-  * log transport: file
