@@ -328,6 +328,38 @@ In case of the unsuccessful request following response will be sent:
   "error": "${ERROR_MESSAGE}"
 }
 ```
+------
+
+- (**IS BEING DEVELOPED**) **GET** `/api/ddf/cli/datasets/removalStatus?waffle-server-token=${AUTH_TOKEN}`
+
+`${AUTH_TOKEN}` is a token acquired from  `/api/ddf/cli/authenticate`
+
+Returns a stats object that contains information on how many concepts, entities and datapoints were already removed from a requested dataset that is being removed.
+
+Following parameters should be provided in the query
+  - **datasetName** - name of the dataset like `open-numbers/ddf--gapminder--systema_globalis`
+
+In case of the successful request following response will be sent:
+
+```json
+{
+  "success": true,
+  "data": {
+      "concepts": "${AMOUNT_OF_CONCEPTS_REMOVED_SO_FAR}",
+      "entities": "${AMOUNT_OF_ENTITIES_REMOVED_SO_FAR}",
+      "datapoints": "${AMOUNT_OF_DATAPOINTS_REMOVED_SO_FAR}",
+    }
+}
+```
+
+In case of the unsuccessful request following response will be sent:
+
+```json
+{
+  "success": false,
+  "error": "${ERROR_MESSAGE}"
+}
+```
 
 ------
 
