@@ -4,7 +4,7 @@ In this chapter wherever you'll stumble upon notation that looks like `${SOME_TE
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+**Table of Contents**
 
 - [DDFQL](#ddfql)
   - [**GET** `/api/ddf/ql?${DDFQL_QUERY_IN_URLON}`](#get-apiddfqlddfql_query_in_urlon)
@@ -593,30 +593,11 @@ In the case of an unsuccessful request following response will be sent:
 
 #### **GET** `/api/vizabi/mc_precomputed_shapes.json`
 
-The following response will be sent:
-
-```json
-{
-  "1800": {...},
-  "1801": {...},
-  ...
-  "2029": {...},
-  "2030": {...}
-}
-```
+This route is used on [Vizabi Tools page](http://www.gapminder.org/tools) only in [mountain chart](http://www.gapminder.org/tools/#_chart-type=mountain).
 
 #### **GET** `/api/vizabi/world-50m.json`
 
-The following response will be sent:
-
-```json
-{
-  "type": "Topology",
-  "objects": {...},
-  "arcs": {...},
-  "transform": {...}
-}
-```
+This route is used on [Vizabi Tools page](http://www.gapminder.org/tools) only in [map chart](http://www.gapminder.org/tools/#_chart-type=map).
 
 ### Development Waffle Server API
 
