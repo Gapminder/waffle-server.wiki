@@ -1,4 +1,16 @@
-# WS data model (part that maps to DDF) consists of the following schemas: 
+# WS data model (part that maps to DDF) consists of the following schemas:
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Types](#types)
+- [Concepts](#concepts)
+- [Datapoints](#datapoints)
+- [Entities](#entities)
+- [Schemas (model for supporting availability queries)](#schemas-model-for-supporting-availability-queries)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Types
 
