@@ -27,7 +27,7 @@ In this chapter wherever you'll stumble upon notation that looks like `${SOME_TE
   - [**POST** `/api/ddf/cli/datasets/default?waffle-server-token=${AUTH_TOKEN}`](#post-apiddfclidatasetsdefaultwaffle-server-tokenauth_token)
   - [**POST** `/api/ddf/cli/datasets/accessToken?waffle-server-token=${AUTH_TOKEN}`](#post-apiddfclidatasetsaccesstokenwaffle-server-tokenauth_token)
   - [**POST** `/api/ddf/cli/cache/clean?waffle-server-token=${AUTH_TOKEN}`](#post-apiddfclicachecleanwaffle-server-tokenauth_token)
-- [Vizabi](#vizabi)
+- [Gapminder Vizabi](#gapminder-vizabi)
   - [**GET** `/api/vizabi/mc_precomputed_shapes.json`](#get-apivizabimc_precomputed_shapesjson)
   - [**GET** `/api/vizabi/world-50m.json`](#get-apivizabiworld-50mjson)
 - [Development Waffle Server API](#development-waffle-server-api)
@@ -589,7 +589,7 @@ In the case of an unsuccessful request following response will be sent:
 }
 ```
 
-### Vizabi
+### [Gapminder Vizabi](https://github.com/vizabi/vizabi)
 
 #### **GET** `/api/vizabi/mc_precomputed_shapes.json`
 
