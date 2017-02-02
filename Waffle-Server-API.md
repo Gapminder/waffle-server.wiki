@@ -555,6 +555,35 @@ In the case of an unsuccessful request following response will be sent:
 }
 ```
 
+## Vizabi
+
+- **GET** `/api/vizabi/mc_precomputed_shapes.json`
+
+The following response will be sent:
+
+```json
+{
+  "1800": {...},
+  "1801": {...},
+  ...
+  "2029": {...},
+  "2030": {...}
+}
+```
+
+- **GET** `/api/vizabi/world-50m.json`
+
+The following response will be sent:
+
+```json
+{
+  "type": "Topology",
+  "objects": {...},
+  "arcs": {...},
+  "transform": {...}
+}
+```
+
 ## Development Waffle Server API
 
 - **POST** `/api/development/populate-documents`
