@@ -108,14 +108,14 @@ Error: Not starting without license key!
 
 *Solution:*
 
-Add to your local [environment variables](https://en.wikipedia.org/wiki/Environment_variable) your newrelic license key,
-which you could generate according to the detailed instruction [here](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key). It should looks like next:
+You should create an [environment variable](https://en.wikipedia.org/wiki/Environment_variable) named `NEWRELIC_KEY`:
 
 ```
 export NEWRELIC_KEY="**********************"
 ```
 
-But if you don't need getting application performance monitoring system, just leave this message, it wouldn't affect proper work of `Waffle Server`.
+Which should exists at the moment of Waffle Server start. Value for this variable you can obtain from newrelic website.
+If you are not interested in Waffle Server performance statistics - just leave this error as is - it won't affect Waffle Server stability in any way.
 
 ### Listen EADDRINUSE ::: `<port>`
 
