@@ -1,32 +1,56 @@
-Many common problems can be solved with one of these steps:
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Try the latest stable version of software](#try-the-latest-stable-version-of-software)
+  - [Nodejs (runtime environment for developing)](#nodejs-runtime-environment-for-developing)
+  - [Npm (package manager)](#npm-package-manager)
+  - [Redis (server, db)](#redis-server-db)
+  - [MongoDB (db)](#mongodb-db)
+  - [Git (version control system)](#git-version-control-system)
+  - [The license key for New Relic (optional)](#the-license-key-for-new-relic-optional)
+- [Common Errors](#common-errors)
+  - [Authentication failed during git cloning process](#authentication-failed-during-git-cloning-process)
+  - [Cannot find module](#cannot-find-module)
+  - [Not starting without New Relic license key](#not-starting-without-new-relic-license-key)
+  - [Listen EADDRINUSE ::: `<port>`](#listen-eaddrinuse--port)
+  - [Redis connection to `<host>:<port>` failed](#redis-connection-to-hostport-failed)
+  - [Mongodb](#mongodb)
+  - [DEFAULT_USER_PASSWORD was not provided](#default_user_password-was-not-provided)
+  - [`Waffle Server` hangs on `Import/Update dataset` process](#waffle-server-hangs-on-importupdate-dataset-process)
+  - [Other](#other)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+*Many common problems can be solved with one of these steps:*
 
 ## Try the latest stable version of software
-#### Nodejs (runtime environment for developing)
+### Nodejs (runtime environment for developing)
 
 Node 6.9.x is supported. Don't use unstable versions.
 Installation/Updating/Upgrading processes you could find [here](https://nodejs.org/en/download/).
 
-#### Npm (package manager)
+### Npm (package manager)
 
 Node 3.10.x is supported. Don't use unstable versions.
 Installation/Updating/Upgrading processes you could find [here](https://nodejs.org/en/download/).
 
-#### Redis (server, db)
+### Redis (server, db)
 
 Redis server 3.2.x is supported.
 Installation/Updating/Upgrading processes you could find [here](https://redis.io/download).
 
-#### MongoDB (db)
+### MongoDB (db)
 
 MongoDB server 3.4.x is supported.
 Installation/Updating/Upgrading processes you could find [here](https://www.mongodb.com/download-center).
 
-#### Git (version control system)
+### Git (version control system)
 
 Git server 2.7.4 is supported.
 Installation/Updating/Upgrading processes you could find [here](https://git-scm.com/downloads).
 
-#### The license key for New Relic (optional)
+### The license key for New Relic (optional)
 
 If you want to get application performance monitoring system,
 please, generate license key according to the detailed instruction [here](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key)
