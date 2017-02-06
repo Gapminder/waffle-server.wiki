@@ -4,12 +4,12 @@ Many common problems can be solved with one of these steps:
 ## Try the latest stable version of node
 
 Node 6.9.x is supported. Don't use unstable versions.
-Installation/Updating/Upgrading processes you could find [here]().
+Installation/Updating/Upgrading processes you could find [here](https://nodejs.org/en/download/).
 
 ## Try the latest stable version of npm
 
 Node 3.10.x is supported. Don't use unstable versions.
-Installation/Updating/Upgrading processes you could find [here]().
+Installation/Updating/Upgrading processes you could find [here](https://nodejs.org/en/download/).
 
 ## Try the latest stable version of Redis
 
@@ -19,17 +19,18 @@ Installation/Updating/Upgrading processes you could find [here](https://redis.io
 ## Try the latest stable version of MongoDB
 
 MongoDB server 3.4.x is supported.
-Installation/Updating/Upgrading processes you could find [here]().
+Installation/Updating/Upgrading processes you could find [here](https://www.mongodb.com/download-center).
 
 ## Try the latest stable version of git
 
 Git server 2.7.4 is supported.
-Installation/Updating/Upgrading processes you could find [here]().
+Installation/Updating/Upgrading processes you could find [here](https://git-scm.com/downloads).
 
 ## Try the license key for New Relic (optional)
 
 If you want to get application performance monitoring system,
-please, generate license key [here]() and use it as environment variable for your WS instance.
+please, generate license key according to the detailed instruction [here](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key)
+and use it as value of environment variable for your `Waffle Server` instance.
 
 ------
 
@@ -46,9 +47,9 @@ fatal: Authentication failed for '***************'
 
 *Solution:*
 
-Generate and add ssh key to repo. Detailed procedure is described [here]().
+Generate and add ssh key to repo. Detailed procedure is described [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account).
 
-### Starting Waffle Server instance
+### Starting `Waffle Server` instance
 
 #### Cannot find module
 
@@ -84,13 +85,13 @@ Error: Not starting without license key!
 *Solution:*
 
 Add to your local [environment variables](https://en.wikipedia.org/wiki/Environment_variable) your newrelic license key,
-which you could generate [here](). It should looks like next:
+which you could generate according to the detailed instruction [here](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key). It should looks like next:
 
 ```
 export NEWRELIC_KEY="**********************"
 ```
 
-But if you don't need getting application performance monitoring system, just leave this message, it wouldn't affect proper work of Waffle Server.
+But if you don't need getting application performance monitoring system, just leave this message, it wouldn't affect proper work of `Waffle Server`.
 
 #### Listen EADDRINUSE ::: `<port>`
 
@@ -114,7 +115,7 @@ Error: listen EADDRINUSE :::8081
         at Function.Module.runMain (module.js:604:10)
 ```
 
-It means you have already run Waffle Server instance, close/kill all of them and try again.
+It means you have already run `Waffle Server` instance, close/kill all of them and try again.
 How you could kill any [process](https://en.wikipedia.org/wiki/Process_(computing)) on your OS you could read [here](https://en.wikipedia.org/wiki/Kill_(command))
 
 #### Redis connection to `<host>:<port>` failed
@@ -166,8 +167,15 @@ It should looks like next:
 export DEFAULT_USER_PASSWORD="ENTER_YOUR_NEW_PASSWORD_HERE"
 ```
 
-### `Waffle Server` hangs on `Import/Update dataset` process
+### Errors during Import/Update process
 
+#### `Waffle Server` hangs on `Import/Update dataset` process
+
+Currently you could import/update dataset only via [CLI tool](https://github.com/Gapminder/waffle-server-import-cli). If you see import or update processes
+take much more time than elapsed time, then do next steps:
+1. Restart `CLI tool` (close the CLI tool and run it again, using correct credentials).
+2. Try to [check state](https://github.com/Gapminder/waffle-server-import-cli#13-check-state) of import/update process for certain dataset/version.
+3. Try to [rollback](https://github.com/Gapminder/waffle-server-import-cli#11-rollback-transaction) if last version of dataset was corrupted.
 
 ### Other
 
