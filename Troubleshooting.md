@@ -3,19 +3,19 @@
 **Table of Contents**
 
 - [Try the latest stable version of software](#try-the-latest-stable-version-of-software)
-  - [Nodejs (runtime environment for developing)](#nodejs-runtime-environment-for-developing)
+  - [Nodejs (runtime development environment)](#nodejs-runtime-environment-for-developing)
   - [Npm (package manager)](#npm-package-manager)
   - [Redis (server, db)](#redis-server-db)
   - [MongoDB (db)](#mongodb-db)
   - [Git (version control system)](#git-version-control-system)
-  - [The license key for New Relic (optional)](#the-license-key-for-new-relic-optional)
+  - [New Relic license key (optional)](#the-license-key-for-new-relic-optional)
 - [Common Errors](#common-errors)
   - [Authentication failed during git cloning process](#authentication-failed-during-git-cloning-process)
   - [Cannot find module](#cannot-find-module)
   - [Not starting without New Relic license key](#not-starting-without-new-relic-license-key)
   - [Listen EADDRINUSE ::: `<port>`](#listen-eaddrinuse--port)
   - [Redis connection to `<host>:<port>` failed](#redis-connection-to-hostport-failed)
-  - [Mongodb](#mongodb)
+  - [MongoDB](#mongodb)
   - [DEFAULT_USER_PASSWORD was not provided](#default_user_password-was-not-provided)
   - [`Waffle Server` hangs on `Import/Update dataset` process](#waffle-server-hangs-on-importupdate-dataset-process)
   - [Other](#other)
@@ -24,40 +24,40 @@
 
 *Many common problems can be solved with one of these steps:*
 
-## Make sure of the latest versions of software, required by Waffle Server installed
+## Make sure that the latest versions of software, required by Waffle Server are installed
 
-### Nodejs (runtime environment for developing)
+### Nodejs (runtime development environment)
 
 Node 6.9.x is supported. Don't use unstable versions.
-Installation/Updating/Upgrading processes you could find [here](https://nodejs.org/en/download/).
+Installation/Updating/Upgrading processes can be found [here](https://nodejs.org/en/download/).
 
 ### Npm (package manager)
 
 Node 3.10.x is supported. Don't use unstable versions.
-Installation/Updating/Upgrading processes you could find [here](https://nodejs.org/en/download/).
+Installation/Updating/Upgrading processes can be found [here](https://nodejs.org/en/download/).
 
 ### Redis (server, db)
 
 Redis server 3.2.x is supported.
-Installation/Updating/Upgrading processes you could find [here](https://redis.io/download).
+Installation/Updating/Upgrading processes can be found [here](https://redis.io/download).
 
 ### MongoDB (db)
 
 MongoDB server 3.4.x is supported.
-Installation/Updating/Upgrading processes you could find [here](https://www.mongodb.com/download-center).
+Installation/Updating/Upgrading processes can be found [here](https://www.mongodb.com/download-center).
 
 ### Git (version control system)
 
 Git server 2.7.4 is supported.
-Installation/Updating/Upgrading processes you could find [here](https://git-scm.com/downloads).
+Installation/Updating/Upgrading processes can be found [here](https://git-scm.com/downloads).
 
-### The license key for New Relic (optional)
+### New Relic license key (optional)
 
 If you want to get an application performance monitoring statistics, please,
 generate license key according to the [detailed instruction](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key) and use
 it as value for environment variable in your `Waffle Server` setup.
 
-**Important:** new relic key should be generated inside `waffle-server` folder.
+**Important:** New Relic key should be generated inside `waffle-server` folder.
 The file name of the license key must be `dev`.
 
 ------
@@ -73,7 +73,7 @@ fatal: Authentication failed for '***************'
 
 *Solution:*
 
-Generate and add ssh key to repo. Detailed procedure is described [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account).
+Generate and add ssh key to the repo. Detailed procedure is described [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account).
 
 ### Cannot find module
 
@@ -93,7 +93,7 @@ Error: Cannot find module '<module name>'
 
 *Solution:*
 
-Inside repo folder (e.g. `waffle-server`) run
+Inside repo directory (e.g. `waffle-server`) run
 
 ```
 npm i
@@ -114,7 +114,7 @@ You should create an [environment variable](https://en.wikipedia.org/wiki/Enviro
 export NEWRELIC_KEY="**********************"
 ```
 
-Which should exists at the moment of Waffle Server start. Value for this variable you can obtain from newrelic website.
+Please, note, that variable should exist at the moment of Waffle Server start. Its value can be obtained from New Relic website.
 If you are not interested in Waffle Server performance statistics - just leave this error as is - it won't affect Waffle Server stability in any way.
 
 ### Listen EADDRINUSE ::: `<port>`
@@ -139,8 +139,8 @@ Error: listen EADDRINUSE :::8081
         at Function.Module.runMain (module.js:604:10)
 ```
 
-It means you have already run `Waffle Server` instance, close/kill all of them and try again.
-How you could kill any [process](https://en.wikipedia.org/wiki/Process_(computing)) on your OS you could read [here](https://en.wikipedia.org/wiki/Kill_(command))
+It means if there is already `Waffle Server` instance running, close/kill it and try again.
+If you're new to terminal commands, you can read on how to kill any [process](https://en.wikipedia.org/wiki/Process_(computing)) on your OS  [here](https://en.wikipedia.org/wiki/Kill_(command))
 
 ### Redis connection to `<host>:<port>` failed
 
@@ -148,9 +148,9 @@ How you could kill any [process](https://en.wikipedia.org/wiki/Process_(computin
 Redis connection to <host>:<port> failed - connect ECONNREFUSED <host>:<port>
 ```
 
-It means you didn't run redis-server service. How to run it on your OS you could read [here](https://redis.io) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
+It means you didn't run Redis-server service. Read on how to run it on your OS [here](https://redis.io) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
 
-### Mongodb
+### MongoDB
 
 ```
 db connect error { MongoError: failed to connect to server [<host>:<port>] on first connect
@@ -173,7 +173,7 @@ db connect error { MongoError: failed to connect to server [<host>:<port>] on fi
 
 ```
 
-It means you didn't run mongod service. How to run it on your OS you could read [here](https://docs.mongodb.com/manual/tutorial/manage-mongodb-processes/) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
+It means you didn't run MongoDB service. Read on how to run it on your OS [here](https://docs.mongodb.com/manual/tutorial/manage-mongodb-processes/) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
 
 
 ### DEFAULT_USER_PASSWORD was not provided
@@ -185,7 +185,7 @@ DEFAULT_USER_PASSWORD was not provided
 *Solution:*
 
 Add to your local [environment variables](https://en.wikipedia.org/wiki/Environment_variable) new variable DEFAULT_USER_PASSWORD with value.
-It should looks like next:
+It should look as follows:
 
 ```
 export DEFAULT_USER_PASSWORD="ENTER_YOUR_NEW_PASSWORD_HERE"
@@ -193,17 +193,17 @@ export DEFAULT_USER_PASSWORD="ENTER_YOUR_NEW_PASSWORD_HERE"
 
 ### `Waffle Server` hangs on `Import/Update dataset` process
 
-Currently you could import/update dataset only via [CLI tool](https://github.com/Gapminder/waffle-server-import-cli). If you see import or update processes
-take much more time than elapsed time, then do next steps:
+Currently, you can import/update dataset only via [CLI tool](https://github.com/Gapminder/waffle-server-import-cli). If import or update processes
+takes much more time than total approximate time, then perform following steps:
 
 1. Restart `CLI tool` (close the CLI tool and run it again, using correct credentials).
 1. Try to [check state](https://github.com/Gapminder/waffle-server-import-cli#13-check-state) of import/update process for certain dataset/version.
-1. Try to [rollback](https://github.com/Gapminder/waffle-server-import-cli#11-rollback-transaction) if last version of dataset was corrupted.
+1. Try to [rollback](https://github.com/Gapminder/waffle-server-import-cli#11-rollback-transaction) if the last version of dataset was corrupted.
 
 ### Other
 
 * Some strange issues can be resolved by simply running `npm cache clean` and trying again.
-* If you are having trouble with `npm install`, use the `-verbose` option to have more details.
-* In case you've got an old dataset version instead new one, try to clean Redis cache `redis-cli FLUSHALL && redis-cli FLUSHDB`
+* If you are having trouble with `npm install`, use the `-verbose` option to have a more detailed error log.
+* In case you've got an old dataset version instead of a new one, try to clean Redis cache `redis-cli FLUSHALL && redis-cli FLUSHDB`
 
-See <https://github.com/Gapminder/waffle-server/issues> for more about unusual problems.
+See <https://github.com/Gapminder/waffle-server/issues> for more information about unusual problems.
