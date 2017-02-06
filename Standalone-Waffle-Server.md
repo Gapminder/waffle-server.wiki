@@ -58,7 +58,7 @@ In order to look at them you should open virtual machine, and access generated a
       ]
    ```
 
-4. Then you can create shared folder in your local virtual machine and copy to this folder all the data from `"Mountpoint"` path (see input from step #3).
+4. Then you can create [shared folder](http://www.howtogeek.com/189974/how-to-share-your-computers-files-with-a-virtual-machine/) in your local virtual machine and copy to this folder all the data from `"Mountpoint"` path (see input from step #3).
 
 At the moment following volume names are used in the standalone WS for Windows:
 - `waffleserver_mongodata` - MongoDB database files;
