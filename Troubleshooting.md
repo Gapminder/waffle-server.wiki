@@ -57,7 +57,7 @@ If you want to get an application performance monitoring statistics, please,
 generate license key according to the [detailed instruction](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key) and use
 it as value for environment variable in your `Waffle Server` setup.
 
-**Important:** new relic key should be generated insice `waffle-server` folder.
+**Important:** new relic key should be generated inside `waffle-server` folder.
 The file name of the license key must be `dev`.
 
 ------
