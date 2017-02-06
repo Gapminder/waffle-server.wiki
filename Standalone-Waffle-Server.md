@@ -11,12 +11,12 @@
      WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml up
      ```
 5. Access vizabi tools page on [http://localhost:8080/tools](http://localhost:8080/tools)
-   - **Windows users instead**: access vizabi tools using a virtual machine IP acquired by executing `docker-machine ip default` in the _Docker QuickStart shell_. Then using this IP - access the vizabi tools page on `http://${DEFAULT_DOCKER_MACHINE_IP}:8080/tools`.
+   - **Windows users instead**: acquire an IP address of virtual machine by executing `docker-machine ip default` in the _Docker QuickStart shell_, then using this IP, access vizabi tools page on `http://${DEFAULT_DOCKER_MACHINE_IP}:8080/tools`.
 
 ### Standalone Waffle Server:
 
 - It will be accessible on http://localhost:3001, hence you can invoke it's [API](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-API) from there. And this address you should use in order to add a new endpoint in [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli);
-  - **Windows users instead**: access **WS** using a virtual machine IP acquired by executing `docker-machine ip default` in the _Docker QuickStart shell_. Then using this IP you can access **WS** on  `http://${DEFAULT_DOCKER_MACHINE_IP}:3001`. Also this address should be used as an endpoint in Waffle Server Import CLI. 
+  - **Windows users instead**: acquire an IP address of virtual machine by executing `docker-machine ip default` in the _Docker QuickStart shell_, Then using this IP you can access **WS** on `http://${DEFAULT_DOCKER_MACHINE_IP}:3001`. Also this address should be used as an endpoint in Waffle Server Import CLI. 
 
 - WS comes without any data in it. That means that you should import it in there using [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli) and Github repository with DDF dataset (for example [ddf--gapminder--systema_globalis](https://github.com/open-numbers/ddf--gapminder--systema_globalis)). Don't forget to mark imported dataset as default in WS Import CLI cause otherwise you won't see any data.
 - You need quite powerful machine for importing ***(RAM is important in there, hence you should have at least 16 GB. Less powerful machines can be tried too, but configuration was verified on 16 GB RAM machine)***.
