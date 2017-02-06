@@ -2,7 +2,7 @@
 1. Install [docker-compose](https://docs.docker.com/compose/install)
    - **Windows users instead**: have to install [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows).
 
-2. Clone (or download as a ZIP archive) WS to the directory of your choice.
+2. Clone (or download as a ZIP archive and unzip) WS to the directory of your choice.
 3. Enter this directory.
 4. Execute in a terminal opened in the WS directory: `docker-compose -f docker-compose.yml -f docker-compose.tools.yml up`.
    - **Windows users instead**: execute in the _Docker QuickStart shell_ opened in the WS directory: 
