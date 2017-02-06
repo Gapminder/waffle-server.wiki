@@ -1,10 +1,10 @@
 ## Run WS (standalone)
-1. install [docker-compose](https://docs.docker.com/compose/install)
+1. Install [docker-compose](https://docs.docker.com/compose/install)
    - **Windows users instead**: have to install [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows).
 
-2. clone WS to the directory of your choice;
-3. enter this directory;
-4. execute in a terminal opened in the WS directory: `docker-compose -f docker-compose.yml -f docker-compose.tools.yml up`;
+2. Clone WS to the directory of your choice.
+3. Enter this directory.
+4. Execute in a terminal opened in the WS directory: `docker-compose -f docker-compose.yml -f docker-compose.tools.yml up`.
    - **Windows users instead**: execute in the _Docker QuickStart shell_ opened in the WS directory: 
 
      ```shell
@@ -15,7 +15,7 @@
 
 ### Standalone Waffle Server:
 
-- it will be accessible on http://localhost:3001, hence you can invoke it's [API](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-API) from there. And this address you should use in order to add a new endpoint in [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli);
+- It will be accessible on http://localhost:3001, hence you can invoke it's [API](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-API) from there. And this address you should use in order to add a new endpoint in [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli);
   - **Windows users instead**: access **WS** using a virtual machine IP acquired by executing `docker-machine ip default` in the _Docker QuickStart shell_. Then using this IP you can access **WS** on  `http://${DEFAULT_DOCKER_MACHINE_IP}:3001`. Also this address should be used as an endpoint in Waffle Server Import CLI. 
 
 - WS comes without any data in it. That means that you should import it in there using [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli) and Github repository with DDF dataset (for example [ddf--gapminder--systema_globalis](https://github.com/open-numbers/ddf--gapminder--systema_globalis)). Don't forget to mark imported dataset as default in WS Import CLI cause otherwise you won't see any data.
@@ -32,9 +32,9 @@
 There are some issues with mounting docker volumes on Windows host machines, this leads to the fact that artifacts generated on Windows by WS will be stored in VirtualBox virtual machine. 
 In order to look at them you should open virtual machine, and access generated artifacts from inside the VM. If you want to copy those artifacts to Windows host - you should:
 
-1. get a list of available docker volumes by executing `docker volume ls` in the _Docker QuickStart shell_;
-2. in the printed list of volumes - find the one (by name) that you are interested in;
-3. get more information regarding a volume that you are interested in by executing `docker volume inspect ${NAME_OF_THE_VOLUME_ACQUIRED_ON_PREVIOUS_STEP}`. After the execution you should see smth similar to: 
+1. Get a list of available docker volumes by executing `docker volume ls` in the _Docker QuickStart shell_.
+2. In the printed list of volumes - find the one (by name) that you are interested in.
+3. Get more information regarding a volume that you are interested in by executing `docker volume inspect ${NAME_OF_THE_VOLUME_ACQUIRED_ON_PREVIOUS_STEP}`. After the execution you should see smth similar to: 
 
    ```javascript
       [
@@ -58,7 +58,7 @@ In order to look at them you should open virtual machine, and access generated a
       ]
    ```
 
-4. then you can create shared folder in your local virtual machine and copy to this folder all the data from `"Mountpoint"` path (see input from step #3).
+4. Then you can create shared folder in your local virtual machine and copy to this folder all the data from `"Mountpoint"` path (see input from step #3).
 
 At the moment following volume names are used in the standalone WS for Windows:
 - `waffleserver_mongodata` - MongoDB database files;
