@@ -4,13 +4,14 @@
 
 2. Clone (or download as a ZIP archive and unzip) WS to the directory of your choice.
 3. Enter this directory.
-4. Execute in a terminal opened in the WS directory: `docker-compose -f docker-compose.yml -f docker-compose.tools.yml up`.
+4. [Generate](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) ___ssh key___ with a name __dev__ (__name is important__) in the WS directory (__location is important__)
+5. Execute in a terminal opened in the WS directory: `docker-compose -f docker-compose.yml -f docker-compose.tools.yml up`.
    - **Windows users instead**: execute in the _Docker QuickStart shell_ opened in the WS directory: 
 
      ```shell
      WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml up
      ```
-5. Access vizabi tools page on [http://localhost:8080/tools](http://localhost:8080/tools)
+6. Access vizabi tools page on [http://localhost:8080/tools](http://localhost:8080/tools)
    - **Windows users instead**: acquire an IP address of virtual machine by executing `docker-machine ip default` in the _Docker QuickStart shell_, then using this IP, access vizabi tools page on `http://${DEFAULT_DOCKER_MACHINE_IP}:8080/tools`.
 
 ### Standalone Waffle Server:
