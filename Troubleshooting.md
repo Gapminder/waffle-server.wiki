@@ -191,9 +191,10 @@ export DEFAULT_USER_PASSWORD="ENTER_YOUR_NEW_PASSWORD_HERE"
 
 Currently you could import/update dataset only via [CLI tool](https://github.com/Gapminder/waffle-server-import-cli). If you see import or update processes
 take much more time than elapsed time, then do next steps:
+
 1. Restart `CLI tool` (close the CLI tool and run it again, using correct credentials).
-2. Try to [check state](https://github.com/Gapminder/waffle-server-import-cli#13-check-state) of import/update process for certain dataset/version.
-3. Try to [rollback](https://github.com/Gapminder/waffle-server-import-cli#11-rollback-transaction) if last version of dataset was corrupted.
+1. Try to [check state](https://github.com/Gapminder/waffle-server-import-cli#13-check-state) of import/update process for certain dataset/version.
+1. Try to [rollback](https://github.com/Gapminder/waffle-server-import-cli#11-rollback-transaction) if last version of dataset was corrupted.
 
 ### Other
 
