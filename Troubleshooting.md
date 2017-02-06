@@ -24,7 +24,8 @@
 
 *Many common problems can be solved with one of these steps:*
 
-## Try the latest stable version of software
+## Make sure of the latest versions of software, required by Waffle Server installed
+
 ### Nodejs (runtime environment for developing)
 
 Node 6.9.x is supported. Don't use unstable versions.
@@ -52,9 +53,12 @@ Installation/Updating/Upgrading processes you could find [here](https://git-scm.
 
 ### The license key for New Relic (optional)
 
-If you want to get application performance monitoring system,
-please, generate license key according to the detailed instruction [here](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key)
-and use it as value of environment variable for your `Waffle Server` instance.
+If you want to get an application performance monitoring statistics, please,
+generate license key according to the [detailed instruction](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key) and use
+it as value for environment variable in your `Waffle Server` setup.
+
+**Important:** new relic key should be generated insice `waffle-server` folder.
+The file name of the license key must be `dev`.
 
 ------
 
