@@ -21,12 +21,12 @@ Installation/Updating/Upgrading processes you could find [here](https://redis.io
 MongoDB server 3.4.x is supported.
 Installation/Updating/Upgrading processes you could find [here](https://www.mongodb.com/download-center).
 
-#### git (version control system)
+#### Git (version control system)
 
 Git server 2.7.4 is supported.
 Installation/Updating/Upgrading processes you could find [here](https://git-scm.com/downloads).
 
-#### Try the license key for New Relic (optional)
+#### The license key for New Relic (optional)
 
 If you want to get application performance monitoring system,
 please, generate license key according to the detailed instruction [here](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key)
@@ -36,9 +36,7 @@ and use it as value of environment variable for your `Waffle Server` instance.
 
 ## Common Errors
 
-### Getting source code from remote repo
-
-#### Authentication failed during git cloning process
+### Authentication failed during git cloning process
 
 ```
 remote: Invalid username or password.
@@ -49,9 +47,7 @@ fatal: Authentication failed for '***************'
 
 Generate and add ssh key to repo. Detailed procedure is described [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account).
 
-### Starting `Waffle Server` instance
-
-#### Cannot find module
+### Cannot find module
 
 ```
 Error: Cannot find module '<module name>'
@@ -75,7 +71,7 @@ Inside repo folder (e.g. `waffle-server`) run
 npm i
 ```
 
-#### Not starting without New Relic license key
+### Not starting without New Relic license key
 
 ```
 New Relic for Node.js halted startup due to an error:
@@ -93,7 +89,7 @@ export NEWRELIC_KEY="**********************"
 
 But if you don't need getting application performance monitoring system, just leave this message, it wouldn't affect proper work of `Waffle Server`.
 
-#### Listen EADDRINUSE ::: `<port>`
+### Listen EADDRINUSE ::: `<port>`
 
 ```
 Error: listen EADDRINUSE :::8081
@@ -118,7 +114,7 @@ Error: listen EADDRINUSE :::8081
 It means you have already run `Waffle Server` instance, close/kill all of them and try again.
 How you could kill any [process](https://en.wikipedia.org/wiki/Process_(computing)) on your OS you could read [here](https://en.wikipedia.org/wiki/Kill_(command))
 
-#### Redis connection to `<host>:<port>` failed
+### Redis connection to `<host>:<port>` failed
 
 ```
 Redis connection to <host>:<port> failed - connect ECONNREFUSED <host>:<port>
@@ -126,7 +122,7 @@ Redis connection to <host>:<port> failed - connect ECONNREFUSED <host>:<port>
 
 It means you didn't run redis-server service. How to run it on your OS you could read [here](https://redis.io) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
 
-#### Mongodb
+### Mongodb
 
 ```
 db connect error { MongoError: failed to connect to server [<host>:<port>] on first connect
@@ -152,7 +148,7 @@ db connect error { MongoError: failed to connect to server [<host>:<port>] on fi
 It means you didn't run mongod service. How to run it on your OS you could read [here](https://docs.mongodb.com/manual/tutorial/manage-mongodb-processes/) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
 
 
-#### DEFAULT_USER_PASSWORD was not provided
+### DEFAULT_USER_PASSWORD was not provided
 
 ```
 DEFAULT_USER_PASSWORD was not provided
@@ -167,9 +163,7 @@ It should looks like next:
 export DEFAULT_USER_PASSWORD="ENTER_YOUR_NEW_PASSWORD_HERE"
 ```
 
-### Errors during Import/Update process
-
-#### `Waffle Server` hangs on `Import/Update dataset` process
+### `Waffle Server` hangs on `Import/Update dataset` process
 
 Currently you could import/update dataset only via [CLI tool](https://github.com/Gapminder/waffle-server-import-cli). If you see import or update processes
 take much more time than elapsed time, then do next steps:
