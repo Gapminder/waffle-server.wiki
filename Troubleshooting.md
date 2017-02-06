@@ -1,32 +1,32 @@
 Many common problems can be solved with one of these steps:
 
-
-## Try the latest stable version of node
+## Try the latest stable version of software
+#### Nodejs (runtime environment for developing)
 
 Node 6.9.x is supported. Don't use unstable versions.
 Installation/Updating/Upgrading processes you could find [here](https://nodejs.org/en/download/).
 
-## Try the latest stable version of npm
+#### Npm (package manager)
 
 Node 3.10.x is supported. Don't use unstable versions.
 Installation/Updating/Upgrading processes you could find [here](https://nodejs.org/en/download/).
 
-## Try the latest stable version of Redis
+#### Redis (server, db)
 
 Redis server 3.2.x is supported.
 Installation/Updating/Upgrading processes you could find [here](https://redis.io/download).
 
-## Try the latest stable version of MongoDB
+#### MongoDB (db)
 
 MongoDB server 3.4.x is supported.
 Installation/Updating/Upgrading processes you could find [here](https://www.mongodb.com/download-center).
 
-## Try the latest stable version of git
+#### git (version control system)
 
 Git server 2.7.4 is supported.
 Installation/Updating/Upgrading processes you could find [here](https://git-scm.com/downloads).
 
-## Try the license key for New Relic (optional)
+#### Try the license key for New Relic (optional)
 
 If you want to get application performance monitoring system,
 please, generate license key according to the detailed instruction [here](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key)
