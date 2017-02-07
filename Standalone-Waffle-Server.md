@@ -1,29 +1,30 @@
 ## Run WS (standalone)
-1. Install [docker-compose](https://docs.docker.com/compose/install)
-   - **Windows users instead**: have to install [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows).
+1. Installing docker-compose
+   - **Linux/MacOS** [installation](https://docs.docker.com/compose/install)
+   - **Windows** users have to install [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows).
 
 2. Clone (or download as a ZIP archive and unzip) WS to the directory of your choice.
 3. Enter this directory.
 4. [Generate](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) a ___ssh key___ with a name __dev__ (__name is important__) in the WS directory (__location is important__). Use _Docker QuickStart shell_ for key generation. Don't provide any _passphrase_ - just hit the `enter`.
  - Make sure to [add the ssh key to your ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#adding-your-ssh-key-to-the-ssh-agent). It may matter in which terminal you do this. Previous problems on Windows were solved by adding it while in the docker quickstart terminal.
-5. Execute in a terminal opened in the WS directory: `docker-compose -f docker-compose.yml -f docker-compose.tools.yml up`.
-   - **Windows users instead**: execute in the _Docker QuickStart shell_ opened in the WS directory: 
+5. For **Linux/MacOS** execute `docker-compose -f docker-compose.yml -f docker-compose.tools.yml up` in a terminal opened in the WS directory.
+   - **Windows** users have to run following in the _Docker QuickStart shell_ opened in the WS directory: 
 
      ```shell
      WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml up
      ```
-6. Access vizabi tools page on [http://localhost:8080/tools](http://localhost:8080/tools)
-   - **Windows users instead**: acquire an IP address of virtual machine by executing `docker-machine ip default` in the _Docker QuickStart shell_, then using this IP, access vizabi tools page on `http://${DEFAULT_DOCKER_MACHINE_IP}:8080/tools`.
+6. Access Vizabi tools page on [http://localhost:8080/tools](http://localhost:8080/tools)
+   - **Windows** users can acquire an IP address of virtual machine by executing `docker-machine ip default` in the _Docker QuickStart shell_, then using this IP, access Vizabi tools page on `http://${DEFAULT_DOCKER_MACHINE_IP}:8080/tools`.
 
 ### Standalone Waffle Server:
 
 - It will be accessible on http://localhost:3001, hence you can invoke its [API](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-API) from there. And this address you should use in order to add a new endpoint in [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli);
-  - **Windows users instead**: acquire an IP address of virtual machine by executing `docker-machine ip default` in the _Docker QuickStart shell_, Then using this IP you can access **WS** on `http://${DEFAULT_DOCKER_MACHINE_IP}:3001`. Also this address should be used as an endpoint in Waffle Server Import CLI. 
+  - **Windows** users can acquire an IP address of virtual machine by executing `docker-machine ip default` in the _Docker QuickStart shell_, Then using this IP you can access **WS** on `http://${DEFAULT_DOCKER_MACHINE_IP}:3001`. Also, this address should be used as an endpoint in Waffle Server Import CLI. 
 
 - Default WS user's password in this mode is `123`, account is `dev@gapminder.org`
 
-- WS comes without any data in it. That means that you should import it in there using [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli) and Github repository with DDF dataset (for example [ddf--gapminder--systema_globalis](https://github.com/open-numbers/ddf--gapminder--systema_globalis)). Don't forget to mark imported dataset as default in WS Import CLI cause otherwise you won't see any data.
-- You need quite powerful machine for importing ***(RAM is important in there, hence you should have at least 16 GB. Less powerful machines can be tried too, but configuration was verified on 16 GB RAM machine)***.
+- WS comes without any data in it. It means that you should import it using [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli) and Github repository with DDF dataset (for example [ddf--gapminder--systema_globalis](https://github.com/open-numbers/ddf--gapminder--systema_globalis)). Don't forget to mark imported dataset as default in WS Import CLI cause otherwise, you won't see any data.
+- You need a quite powerful machine for importing ***(RAM is important in there, hence you should have at least 16 GB. Less powerful machines can be tried too, but the configuration was verified on 16 GB RAM machine)***.
 - All artifacts generated and used by WS can be found in `~/waffle-server` directory. Those artifacts are:
   - cloned datasets: `~/waffle-server/repositories`;
   - generated for dataset update diffs: `~/waffle-server/diffs`;
@@ -33,13 +34,13 @@
 ### Artifacts generated by standalone Waffle Server on Windows
 
 There are some issues with mounting docker volumes on Windows host machines, this leads to the fact that artifacts generated on Windows by WS will be stored in VirtualBox virtual machine. 
-In order to look at them you should open virtual machine, and access generated artifacts from inside the VM. 
+In order to look at them, you should open a virtual machine, and access generated artifacts from inside the VM. 
 
 If you want to copy those artifacts to Windows host - you should:
 
 1. Get a list of available docker volumes by executing `docker volume ls` in the _Docker QuickStart shell_.
 2. In the printed list of volumes - find the one (by name) that you are interested in.
-3. Get more information regarding a volume that you are interested in by executing `docker volume inspect ${NAME_OF_THE_VOLUME_ACQUIRED_ON_PREVIOUS_STEP}`. After the execution you should see smth similar to: 
+3. Get more information regarding a volume that you are interested in by executing `docker volume inspect ${NAME_OF_THE_VOLUME_ACQUIRED_ON_PREVIOUS_STEP}`. After the execution, you should see something similar to: 
 
    ```javascript
       [
