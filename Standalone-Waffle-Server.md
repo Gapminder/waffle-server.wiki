@@ -150,7 +150,7 @@ At the moment following volume names are used in the standalone WS for Windows:
 
 If you want to remove generated artifacts just remove the volume in which they are stored: `docker volume rm ${ARTIFACT_VOLUME_NAME}`.
 
-# Update (rebuild) a service in the docker container
+## Update (rebuild) a service in the docker container
 
 Docker container contains a number of services: `vizabi-tools-page`, `waffle-server`, `redis`, `mongodb`
 To rebuild one of them, for example because their version got updated:
