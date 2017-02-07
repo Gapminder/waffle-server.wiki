@@ -157,8 +157,7 @@ To rebuild one of them, for example because their version got updated:
 
 Windows syntax
 
-1. `WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml build vizabi-tools-page`
-or replace `vizabi-tools-page` by another service from the docker yaml configuration.
+1. `WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml build <SERVICE NAME>`
 2. `WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml rm`
 3. `WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml up`
 
