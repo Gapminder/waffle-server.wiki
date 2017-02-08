@@ -9,5 +9,6 @@
 - [Waffle Server API](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-API)
 - [Waffle Server release](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-release)
 - [Waffle Server support of DDF](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-support-of-DDF)
+- [Amazon AWS Waffle Server deployment](https://github.com/Gapminder/waffle-server/wiki/Amazon-AWS-Waffle-Server-deployment)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
