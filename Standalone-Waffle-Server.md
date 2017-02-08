@@ -80,13 +80,13 @@ If you want to remove generated artifacts just remove the volume in which they a
 Docker container contains a number of services: `vizabi-tools-page`, `waffle-server`, `redis`, `mongodb`
 To rebuild one of them, for example, because their version got updated run following commands:
 
-  - **Windows syntax**
+- **Windows syntax**
 
 1. `WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml build <SERVICE NAME>`
 2. `WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml rm`
 3. `WAFFLE_SERVER_HOST=$(docker-machine ip default) docker-compose -f docker-compose.yml -f docker-compose.windows.yml -f docker-compose.tools.yml up`
 
-  - **Linux/Mac syntax**
+- **Linux/Mac syntax**
 
 1. `docker-compose -f docker-compose.yml -f docker-compose.tools.yml build <SERVICE NAME>`
 2. `docker-compose -f docker-compose.yml -f docker-compose.tools.yml rm`
