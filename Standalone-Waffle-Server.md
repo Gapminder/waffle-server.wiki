@@ -19,7 +19,7 @@
 
 ### Standalone Waffle Server:
 
-- It will be accessible on http://localhost:3001, hence you can invoke its [API](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-API) from there. And this address you should use in order to add a new endpoint in [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli);
+- It will be accessible on `http://localhost:3001`, hence you can invoke its [API](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-API) from there. And this address you should use in order to add a new endpoint in [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli);
   - **Windows** users can acquire an IP address of virtual machine by executing `docker-machine ip default` in the _Docker QuickStart shell_, Then using this IP you can access **WS** on `http://${DEFAULT_DOCKER_MACHINE_IP}:3001`. Also, this address should be used as an endpoint in Waffle Server Import CLI. 
 
 - Default WS user's password in this mode is `123`, account is `dev@gapminder.org`
