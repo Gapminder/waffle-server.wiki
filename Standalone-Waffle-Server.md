@@ -7,7 +7,7 @@
 3. Enter this directory.
 4. [Generate](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) a ___ssh key___ with a name __dev__ (__name is important__) in the WS directory (__location is important__). Use _Docker QuickStart shell_ for key generation. Don't provide any _passphrase_ - just hit the `enter`.
  - Make sure to [add the ssh key to your ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#adding-your-ssh-key-to-the-ssh-agent). It may matter in which terminal you do this. Previous problems on Windows were solved by adding it while in the docker quickstart terminal.
-5. 
+5. Bring it up
    - For **Linux/MacOS** execute `docker-compose -f docker-compose.yml -f docker-compose.tools.yml up` in a terminal opened in the WS directory.
    - **Windows** users have to run following in the _Docker QuickStart shell_ opened in the WS directory: 
 
