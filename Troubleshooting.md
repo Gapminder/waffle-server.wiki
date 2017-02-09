@@ -48,7 +48,7 @@ Installation/Updating/Upgrading processes can be found [here](https://www.mongod
 
 ### Git (version control system)
 
-Git server 2.7.4 is supported.
+Only git version 2.7.4 is supported.
 Installation/Updating/Upgrading processes can be found [here](https://git-scm.com/downloads).
 
 ### New Relic license key (optional)
