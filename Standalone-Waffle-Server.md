@@ -25,7 +25,7 @@
 - Default WS user's password in this mode is `123`, account is `dev@gapminder.org`
 
 - WS comes without any data in it. It means that you should import it using [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli) and Github repository with DDF dataset (for example [ddf--gapminder--systema_globalis](https://github.com/open-numbers/ddf--gapminder--systema_globalis)). Don't forget to mark imported dataset as default in WS Import CLI cause otherwise, you won't see any data.
-- You need a quite powerful machine for importing ***(RAM is important in there, hence you should have at least 16 GB. Less powerful machines can be tried too, but the configuration was verified on 16 GB RAM machine)***.
+- You need a quite powerful machine for importing ***(RAM is important in there, hence you should have at least 16 GB. Less powerful machines can be tried too, but the configuration was verified on 16 GB RAM machine and 8 GB RAM VM on Windows)***.
 - All artifacts generated and used by WS can be found in `~/waffle-server` directory. Those artifacts are:
   - cloned datasets: `~/waffle-server/repositories`;
   - generated for dataset update diffs: `~/waffle-server/diffs`;
