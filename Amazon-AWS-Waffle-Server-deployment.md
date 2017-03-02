@@ -209,7 +209,7 @@ Name of the CloudFormation stack and Docker images uploaded to ECS are unique, h
 ## Waffle Server setup facts
 
 - Once one of the machines in the cluster is down - it will be automatically restarted.
-- In order to access haproxy stats for the machines it uses for load balancing you can access following url `http://${IP_TAKEN_FROM_MACHINE_IN_AWS_WHICH_NAME_ENDS_WITH_wsLoadBalancer}:8080/hpr?12`
+- In order to access haproxy stats for the machines it uses for load balancing you can access following url `http://${IP_TAKEN_FROM_MACHINE_IN_AWS_WHICH_NAME_ENDS_WITH_wsLoadBalancer}:8080/hps?12`
 - Upscalling happening when:
   - MemoryReservation >= 90 for 2 consecutive periods of 300 seconds
 - Downscaling happening when:
