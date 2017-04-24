@@ -4,7 +4,7 @@
 
 Translations import process uses datapackage.json for translations loading.  Process consists from the following steps:
 
-1. According to [spec](https://docs.google.com/document/d/1aynARjsrSgOKsO1dEqboTqANRD1O9u7J_xmxy8m5jW8/edit#) translation location is determined by joining `lang`, `language_tag` and `path` from datapackage.json resources, hence lookup path pattern for loader will be `./lang/${language_tag}/${path.from.reource}`.
+1. According to [spec](https://docs.google.com/document/d/1aynARjsrSgOKsO1dEqboTqANRD1O9u7J_xmxy8m5jW8/edit#heading=h.wwltud39groy) translation location is determined by joining `lang`, `language_tag` and `path` from datapackage.json resources, hence lookup path pattern for loader will be `./lang/${language_tag}/${path.from.reource}`.
 
 2. Then translation file is loaded row by row and filtered by data type *(concepts, entity, datapoint)*
 
