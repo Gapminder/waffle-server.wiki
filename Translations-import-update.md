@@ -1,3 +1,26 @@
+## Translations import
+
+### Translations import flow
+
+Translations import process uses datapackage.json for translations loading.  Process consists from the following steps:
+
+1. According to [spec](https://docs.google.com/document/d/1aynARjsrSgOKsO1dEqboTqANRD1O9u7J_xmxy8m5jW8/edit#) translation location is determined by joining `lang`, `language_tag` and `path` from datapackage.json resources, hence lookup path pattern for loader will be `./lang/${language_tag}/${path.from.reource}`.
+
+2. Then translation file is loaded row by row and filtered by data type *(concepts, entity, datapoint)*
+
+3. Here we have split point and process differs depending what data type gets updated
+
+   - **Concept:** translation gets added to the target which is searched using following properties:
+     -  `unique identifier` (`concept` column)
+   - **Entity: ** translation gets added to the target which is searched using following properties:
+     - `path`
+     - `entity identifier`(defined by primaryKey)
+     - `is--` columns (e.g. `is--country = true` or `is--city = false`)
+   - **Datapoint:** translation gets added to the target which is searched using following properties:
+     - `path`
+     - `dimensions`
+     - `indicator`
+
 ## Translations update
 
 **WS-CLI** generates **diff file** with removed, updated and created translations for **translation target** (*entity, concept, datapoint*) (a.k.a. as **translation actions file**).
