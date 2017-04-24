@@ -23,7 +23,7 @@ Consists from following steps:
    - **for an entity** - using  query that consists from: `domain`, `entity sets` ,  `entity identifier` and a `source file name where entity is located`.
     - **for a concept** - using  query that consists from: `concept unique identifier`.
 5. At this step depending on action:
-   - **remove** -  if translation was removed for a target that was already marked as removed in current version - we remove given translation from target. In case if target was not updated in current transaction or was created in current transaction - we mark this  target as removed and create new one without removed translation.
+   - **remove** -  if translation was removed for a target that was already marked as removed in current version - we remove given translation from target. In case if target was updated in current transaction - we remove given translation from target. In case if target was not updated in current transaction - we mark target as removed and create new once with given translation removed from target.
    - **update, create** - if translation target was created in scope of the current transaction then we just add translation to the target. If target was not touched in scope of the current transaction - we mark target as deleted and create new one with translation added.
 
 There are couple details worth mentioning in this flow:
