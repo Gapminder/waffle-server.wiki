@@ -12,7 +12,7 @@ Translations import process uses datapackage.json for translations loading.  Pro
 
    - **Concept:** translation gets added to the target which is searched using following properties:
      -  `unique identifier` (`concept` column)
-   - **Entity: ** translation gets added to the target which is searched using following properties:
+   - **Entity:** translation gets added to the target which is searched using following properties:
      - `path`
      - `entity identifier`(defined by primaryKey)
      - `is--` columns (e.g. `is--country = true` or `is--city = false`)
