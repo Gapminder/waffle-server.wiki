@@ -12,4 +12,5 @@
 - [Amazon AWS Waffle Server deployment](https://github.com/Gapminder/waffle-server/wiki/Amazon-AWS-Waffle-Server-deployment)
 - [Amazon AWS Waffle Server deployment](https://github.com/Gapminder/waffle-server/wiki/Amazon-AWS-Waffle-Server-deployment)
 - [Translations import/update](https://github.com/Gapminder/waffle-server/wiki/Translations-import-update)
+- [Waffle Server: Bird's eye view](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server:-Bird's-eye-view)
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
