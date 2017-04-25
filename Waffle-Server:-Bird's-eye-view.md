@@ -1,1 +1,1 @@
-TBD
+![waffle-server bird's eye view](https://lh3.googleusercontent.com/Y3Gj67H5_61wLWRF9i7Shwf1t-iwF17Gnf8X2deC4On4muhX2KrRwaEtbRROEsGRs56Sop_1_CDg44I=w1784-h843-rw)
