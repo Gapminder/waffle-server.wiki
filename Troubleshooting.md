@@ -202,7 +202,7 @@ takes much more time than total approximate time, then perform following steps:
 1. Try to [rollback](https://github.com/Gapminder/waffle-server-import-cli#11-rollback-transaction) if the last version of dataset was corrupted.
 
 ### WS has failed on AWS
-In order to restart the WS you need to access AWS console (EC2 instances), find there a machine with a name that follows next pattern - `${DEVSTACKNAME}-wsNode` and terminate it (right-click on the node and choose in the menu). In couple minutes new machine will be restarted by the cluster. *Important*: you should know the ${DEVSTACKNAME} in order to accomplish this. By convention, all the dev stacks start with `wsdevstack`.
+In order to restart the WS you need to access AWS console (EC2 instances), find there a machine with a name that follows next pattern - `${DEVSTACKNAME}-wsNode` and terminate it (right-click on the node and choose in the menu). In couple minutes new machine will be restarted by the cluster. *Important*: you should know the ${DEVSTACKNAME} in order to accomplish this. By convention, all the dev stack names start with a `wsdevstack`.
 
 ### Other
 
