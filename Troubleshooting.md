@@ -18,6 +18,7 @@
   - [MongoDB](#mongodb)
   - [DEFAULT_USER_PASSWORD was not provided](#default_user_password-was-not-provided)
   - [`Waffle Server` hangs on `Import/Update dataset` process](#waffle-server-hangs-on-importupdate-dataset-process)
+  - [WS has failed on AWS](#ws-has-failed-on-aws)
   - [Other](#other)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -199,6 +200,9 @@ takes much more time than total approximate time, then perform following steps:
 1. Restart `CLI tool` (close the CLI tool and run it again, using correct credentials).
 1. Try to [check state](https://github.com/Gapminder/waffle-server-import-cli#13-check-state) of import/update process for certain dataset/version.
 1. Try to [rollback](https://github.com/Gapminder/waffle-server-import-cli#11-rollback-transaction) if the last version of dataset was corrupted.
+
+### WS has failed on AWS
+In order to restart the WS you need to access AWS console (EC2 instances), find there a machine with a name that follows next pattern - `${DEVSTACKNAME}-wsNode` and terminate it (right-click on the node and choose in the menu). In couple minutes new machine will be restarted by the cluster. *Important*: you should know the ${DEVSTACKNAME} in order to accomplish this. By convention, all the dev stacks start with `wsdevstack`.
 
 ### Other
 
