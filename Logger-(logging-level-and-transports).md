@@ -1,4 +1,4 @@
-You could flexibly change a logging level when necessary.
+The user can flexibly change a logging level when necessary.
 
 **Example**
 `NODE_ENV=development LOG_LEVEL=error node ./server.js`
