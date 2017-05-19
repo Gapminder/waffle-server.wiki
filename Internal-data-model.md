@@ -1,4 +1,4 @@
-# WS data model (part that maps to DDF) consists of the following schemas:
+# WS data model (a part that maps to DDF) consists of the following schemas:
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -14,10 +14,10 @@
 
 ## Types
 
-Here I will list types that have not quite intuitive names:
-- `Mixed` this type means that field having it might contain any value
-- `ObjectId` this type means that field contains a reference to the document in the other collection of documents.
-- `{}` - means that field contains set of key-value pairs as a value
+Here is a list of types with not quite intuitive names:
+- `Mixed` - field of this type can contain any value
+- `ObjectId` - field of this type contains a reference to the document in another document collection.
+- `{}` - field of this type contains set of key-value pairs as a single value
 
 ## Concepts
 
@@ -58,7 +58,7 @@ Here I will list types that have not quite intuitive names:
   domain: {type: ObjectId, ref: 'Concepts'},
 
   // 8.
-  // This property is used to indicate version of dataset in which this concept was introduced.
+  //  This property is used to indicate a version of the dataset in which this concept was introduced.
   // Corresponds to TRANSACTION creation time.
   from: {type: Number, required: true},
 
@@ -146,7 +146,7 @@ Here I will list types that have not quite intuitive names:
   sources: [{type: String, required: true}],
 
   // 4.
-  // This field contains row from which entity was imported in a form of Javascript object or simply dictionary.
+  // This field contains row from which entity was imported in the form of a Javascript object or simply dictionary.
   properties: {},
 
   // 5.
@@ -162,7 +162,7 @@ Here I will list types that have not quite intuitive names:
   sets: [{type: ObjectId, ref: 'Concepts'}],
 
   // 8.
-  // This property is used to indicate version of dataset in which this entity was introduced.
+  // This property is used to indicate a version of a dataset in which this entity was introduced.
   // Corresponds to TRANSACTION creation time.
   from: {type: Number, required: true},
   
@@ -184,7 +184,7 @@ Here I will list types that have not quite intuitive names:
 {
   // 1.
   // If the object represented by this model contains 2 or more elements in key field then this object describes datapoint
-  // If key contains only one element and this element equals to 'concept' string then it describes concept
+  // If key contains only one element and this element equals to 'concept' string, then it describes concept
   // Otherwise it describes entity
   key: [{type: String, required: true}],
   
@@ -197,11 +197,11 @@ Here I will list types that have not quite intuitive names:
   source: [{type: String, required: true}],
 
   // 4.
-  // This is internal WS field for faster searching concepts corresponding to schema's key
+  // This is internal WS field for faster searching of concepts corresponding to schema's key
   keyOriginIds: [{type: ObjectId, ref: 'Concepts'}],
 
   // 5.
-  // This is internal WS field for faster searching concepts corresponding to schema's value
+  // This is internal WS field for faster searching of concepts corresponding to schema's value
   valueOriginId: {type: ObjectId, ref: 'Concepts'},
 
   // 6.
