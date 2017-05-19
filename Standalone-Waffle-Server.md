@@ -1,8 +1,8 @@
 ## Run WS (standalone)
 1. Install docker-compose
    - **Linux/MacOS** [installation](https://docs.docker.com/compose/install).
-   - **Windows (below 10 PRO)** users have to install [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows).
-   - **Windows 10 PRO** [installation](https://docs.docker.com/docker-for-windows).
+   - **Windows (below 10 Pro)** users have to install [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows).
+   - **Windows 10 Pro** [installation](https://docs.docker.com/docker-for-windows).
      - Make sure you've [shared drives](https://docs.docker.com/docker-for-windows/#/shared-drives) after the installation is complete.
 
 2. Clone (or download as a ZIP and uncompress) WS to the directory of your choice.
@@ -56,7 +56,7 @@ If there is a need to copy those artifacts to Windows host:
 
 1. Get a list of available Docker volumes by executing `docker volume ls` in the _Docker QuickStart shell_.
 2. In the printed list of volumes - find **waffleserver_mongodata**.
-3. Get more information regarding **waffleserver_mongodata** volume by executing `docker volume inspect waffleserver_mongodata`. After the execution, output will be similar to: 
+3. Get more information regarding **waffleserver_mongodata** volume by executing `docker volume inspect waffleserver_mongodata`. After the execution, the output will be similar to: 
 
    ```javascript
       [
