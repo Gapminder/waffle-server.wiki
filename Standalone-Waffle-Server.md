@@ -3,12 +3,12 @@
    - **Linux/MacOS** [installation](https://docs.docker.com/compose/install).
    - **Windows (below 10 Pro)** users have to install [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows).
    - **Windows 10 Pro** [installation](https://docs.docker.com/docker-for-windows).
-     - Make sure you've [shared drives](https://docs.docker.com/docker-for-windows/#/shared-drives) after the installation is complete.
+     - Make sure that [drives are shared](https://docs.docker.com/docker-for-windows/#/shared-drives) after the installation is complete.
 
-2. Clone (or download as a ZIP and uncompress) WS to the directory of your choice.
+2. Clone (or download as a ZIP and uncompress) WS to the directory of choice.
 3. Enter directory with uncompressed contents.
 4. [Generate](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) an ___ssh key___ with a __dev__ name (__the name is important__) in the WS directory (__location is important__). Use _Docker QuickStart shell_ for key generation. Don't provide any _passphrase_ - just press __Enter__.
- - Make sure to [add the ssh key to your ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#adding-your-ssh-key-to-the-ssh-agent). It may matter in which terminal you do this. Previous problems on Windows were solved by adding it while in the _Docker QuickStart shell_.
+ - Make sure to [add the ssh key to ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#adding-your-ssh-key-to-the-ssh-agent). It may matter in which terminal the action is performed. Previous problems on Windows were solved by adding it while in the _Docker QuickStart shell_.
 5. Starting Waffle Server
    - For **Linux/MacOS** run `docker-compose -f docker-compose.yml -f docker-compose.tools.yml up` in a terminal opened in the WS directory.
    - **Windows 10 (below __Pro__)** users have to run following command in the _Docker QuickStart shell_ opened in the WS directory: 
@@ -28,12 +28,12 @@
 
 ### Standalone Waffle Server:
 
-- Standalone Waffle Server will be accessible on `http://localhost:3001`, hence you can invoke its [API](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-API) from there. To add a new endpoint in [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli) use `http://localhost:3001`;
+- Standalone Waffle Server will be accessible on `http://localhost:3001`, hence its [API](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-API) can be invoked from there. To add a new endpoint in [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli) use `http://localhost:3001`;
   - **Windows 10 (below _Pro_)** users can acquire an IP address of virtual machine by executing `docker-machine ip default` in the _Docker QuickStart shell_. By using this IP user can access **WS** on port `3001`: `http://${DEFAULT_DOCKER_MACHINE_IP}:3001`. Also, this address should be used as an endpoint in Waffle Server Import CLI. 
 
 - Default Waffle Server credentials: Username: `dev@gapminder.org`, Password: `123`.
 
-- WS comes without any data in it. You should import the desired dataset using [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli) and Github repository with DDF dataset (i.e., [ddf--gapminder--systema_globalis](https://github.com/open-numbers/ddf--gapminder--systema_globalis)). Don't forget to mark imported dataset as `default` in WS Import CLI because otherwise, there won't be any data.
+- WS comes without any data in it, therefore desired dataset has to be imported using [Waffle Server Import CLI](https://github.com/Gapminder/waffle-server-import-cli) and Github repository with DDF dataset (i.e., [ddf--gapminder--systema_globalis](https://github.com/open-numbers/ddf--gapminder--systema_globalis)). Don't forget to mark imported dataset as `default` in WS Import CLI because otherwise, there won't be any data.
 - Importing requires a powerful machine. Configuration was tested on following setups:
     - 16GB RAM machine on Linux
     - 8 GB RAM machine on macOS
