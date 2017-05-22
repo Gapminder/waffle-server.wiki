@@ -58,7 +58,7 @@ If you want to get an application performance monitoring statistics, please,
 generate license key according to the [detailed instruction](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key) and use
 it as value for environment variable in your `Waffle Server` setup.
 
-**Important:** New Relic key should be generated inside `waffle-server` folder.
+**Important:** New Relic key should be generated inside the `waffle-server` folder.
 The file name of the license key must be `dev`.
 
 ------
@@ -74,7 +74,7 @@ fatal: Authentication failed for '***************'
 
 *Solution:*
 
-Generate and add ssh key to the repo. Detailed procedure is described [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account).
+Generate and add ssh key to the repo. The detailed procedure is described [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account).
 
 ### Cannot find module
 
@@ -94,7 +94,7 @@ Error: Cannot find module '<module name>'
 
 *Solution:*
 
-Inside repo directory (e.g. `waffle-server`) run
+Run the following command inside repo directory (e.g. `waffle-server`):
 
 ```
 npm i
@@ -109,14 +109,14 @@ Error: Not starting without license key!
 
 *Solution:*
 
-You should create an [environment variable](https://en.wikipedia.org/wiki/Environment_variable) named `NEWRELIC_KEY`:
+Create an [environment variable](https://en.wikipedia.org/wiki/Environment_variable) named NEWRELIC_KEY:
 
 ```
 export NEWRELIC_KEY="**********************"
 ```
 
-Please, note, that variable should exist at the moment of Waffle Server start. Its value can be obtained from New Relic website.
-If you are not interested in Waffle Server performance statistics - just leave this error as is - it won't affect Waffle Server stability in any way.
+Please, note, that variable should exist at the moment of Waffle Server start. Its value is obtainable from New Relic website.
+If there is no need in Waffle Server performance statistics - just leave this error as is - it will not affect Waffle Server stability in any way.
 
 ### Listen EADDRINUSE ::: `<port>`
 
@@ -140,8 +140,8 @@ Error: listen EADDRINUSE :::8081
         at Function.Module.runMain (module.js:604:10)
 ```
 
-It means if there is already `Waffle Server` instance running, close/kill it and try again.
-If you're new to terminal commands, you can read on how to kill any [process](https://en.wikipedia.org/wiki/Process_(computing)) on your OS  [here](https://en.wikipedia.org/wiki/Kill_(command))
+It means if there is already `Waffle Server` instance running, it is necessary to close/kill it and try again.
+Read on how to kill any [process](https://en.wikipedia.org/wiki/Process_(computing)) on any OS [here](https://en.wikipedia.org/wiki/Kill_(command))
 
 ### Redis connection to `<host>:<port>` failed
 
@@ -149,7 +149,7 @@ If you're new to terminal commands, you can read on how to kill any [process](ht
 Redis connection to <host>:<port> failed - connect ECONNREFUSED <host>:<port>
 ```
 
-It means you didn't run Redis-server service. Read on how to run it on your OS [here](https://redis.io) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
+It means that Redis-server service is not running. Read on how to run it on desired OS [here](https://redis.io) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
 
 ### MongoDB
 
@@ -174,7 +174,7 @@ db connect error { MongoError: failed to connect to server [<host>:<port>] on fi
 
 ```
 
-It means you didn't run MongoDB service. Read on how to run it on your OS [here](https://docs.mongodb.com/manual/tutorial/manage-mongodb-processes/) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
+It means that MongoDB service is not running. Read on how to run it on desired OS [here](https://docs.mongodb.com/manual/tutorial/manage-mongodb-processes/) and [here](https://en.wikipedia.org/wiki/Operating_system_service_management)
 
 
 ### DEFAULT_USER_PASSWORD was not provided
@@ -185,7 +185,7 @@ DEFAULT_USER_PASSWORD was not provided
 
 *Solution:*
 
-Add to your local [environment variables](https://en.wikipedia.org/wiki/Environment_variable) new variable DEFAULT_USER_PASSWORD with value.
+Add new variable DEFAULT_USER_PASSWORD to local [environment variables](https://en.wikipedia.org/wiki/Environment_variable) with desired value.
 It should look as follows:
 
 ```
@@ -194,20 +194,20 @@ export DEFAULT_USER_PASSWORD="ENTER_YOUR_NEW_PASSWORD_HERE"
 
 ### `Waffle Server` hangs on `Import/Update dataset` process
 
-Currently, you can import/update dataset only via [CLI tool](https://github.com/Gapminder/waffle-server-import-cli). If import or update processes
-takes much more time than total approximate time, then perform following steps:
+Currently importing/updating dataset is possible only via [CLI tool](https://github.com/Gapminder/waffle-server-import-cli). If import or update processes
+takes more time than total approximate time, perform following steps:
 
 1. Restart `CLI tool` (close the CLI tool and run it again, using correct credentials).
 1. Try to [check state](https://github.com/Gapminder/waffle-server-import-cli#13-check-state) of import/update process for certain dataset/version.
 1. Try to [rollback](https://github.com/Gapminder/waffle-server-import-cli#11-rollback-transaction) if the last version of dataset was corrupted.
 
 ### WS has failed on AWS
-In order to restart the WS you need to access AWS console (EC2 instances), find there a machine with a name that follows next pattern - `${DEVSTACKNAME}-wsNode` and terminate it (right-click on the node and choose in the menu). In couple minutes new machine will be restarted by the cluster. *Important*: you should know the ${DEVSTACKNAME} in order to accomplish this. By convention, all the dev stack names start with a `wsdevstack`.
+To restart the WS you need to access AWS console (EC2 instances), find there a machine with a name that follows next pattern - `${DEVSTACKNAME}-wsNode` and terminate it (right-click on the node and choose in the menu). In couple minutes new machine will be restarted by the cluster. *Important*: you should know the ${DEVSTACKNAME} to accomplish this. By convention, all the dev stack names start with a `wsdevstack`.
 
 ### Other
 
 * Some strange issues can be resolved by simply running `npm cache clean` and trying again.
 * If you are having trouble with `npm install`, use the `-verbose` option to have a more detailed error log.
-* In case you've got an old dataset version instead of a new one, try to clean Redis cache `redis-cli FLUSHALL && redis-cli FLUSHDB`
+* In case you have got an old dataset version instead of a new one, try to clean Redis cache `redis-cli FLUSHALL && redis-cli FLUSHDB`
 
 See <https://github.com/Gapminder/waffle-server/issues> for more information about unusual problems.
