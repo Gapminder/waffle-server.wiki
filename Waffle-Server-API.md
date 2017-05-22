@@ -1,6 +1,6 @@
 # Waffle Server API
 
-In this chapter wherever you'll stumble upon notation that looks like `${SOME_TEXT}` - it means that this is a placeholder and its real value should be either set by the user or WS itself.
+'Note: all notations that look like `${SOME_TEXT}` - mean that this is a placeholder and its real value should be either set by the user or WS itself.'
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
