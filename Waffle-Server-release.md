@@ -6,7 +6,7 @@
 
     Example: `CONVENTIONAL_GITHUB_RELEASER_TOKEN=aaaaaaaaaabbbbbbbbbbccccccccccffffffffff npm version minor`
 
-  - this command understands following parameters:
+  - this command accepts following parameters:
     - `major` (having initially version **0.0.0** by applying this option it will be changed to **1.0.0**).
 
         Example:
@@ -32,7 +32,7 @@
       1. CHANGELOG.md - because of added history.
       2. package.json - because of bumped version.
 
-    **Note:** `aaaaaaaaaabbbbbbbbbbccccccccccffffffffff` - is the fake token. To generate proper one you need to do following: [github tutorial](https://help.github.com/articles/creating-an-access-token-for-command-line-use)
+    **Note:** `aaaaaaaaaabbbbbbbbbbccccccccccffffffffff` - is the fake token. To generate proper one you need to follow [github tutorial](https://help.github.com/articles/creating-an-access-token-for-command-line-use)
 
     **Important note:** you should merge `development` branch into `master` and **perform `npm version` on `master`** branch according to our [gitflow](https://github.com/valor-software/valor-style-guides/tree/master/gitflow)
 
