@@ -14,10 +14,10 @@
 
 ## Types
 
-Here is a list of types with not quite intuitive names:
-- `Mixed` - field of this type can contain any value
-- `ObjectId` - field of this type contains a reference to the document in another document collection.
-- `{}` - field of this type contains set of key-value pairs as a single value
+List of types with not quite intuitive names:
+- `Mixed` - can contain any value
+- `ObjectId` - contains a reference to the document in another document collection.
+- `{}` - contains set of key-value pairs as a single value
 
 ## Concepts
 
