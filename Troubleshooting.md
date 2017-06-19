@@ -54,12 +54,12 @@ Installation/Updating/Upgrading processes can be found [here](https://git-scm.co
 
 ### New Relic license key (optional)
 
-If you want to get an application performance monitoring statistics, please,
+If there is a need to get an application performance monitoring statistics, please,
 generate license key according to the [detailed instruction](https://docs.newrelic.com/docs/accounts-partnerships/accounts/account-setup/license-key) and use
-it as value for environment variable in your `Waffle Server` setup.
+it as value for environment variable in `Waffle Server` setup.
 
 **Important:** New Relic key should be generated inside the `waffle-server` folder.
-The file name of the license key must be `dev`.
+License key must be named `dev`.
 
 ------
 
@@ -202,12 +202,12 @@ takes more time than total approximate time, perform following steps:
 1. Try to [rollback](https://github.com/Gapminder/waffle-server-import-cli#11-rollback-transaction) if the last version of dataset was corrupted.
 
 ### WS has failed on AWS
-To restart the WS you need to access AWS console (EC2 instances), find there a machine with a name that follows next pattern - `${DEVSTACKNAME}-wsNode` and terminate it (right-click on the node and choose in the menu). In couple minutes new machine will be restarted by the cluster. *Important*: you should know the ${DEVSTACKNAME} to accomplish this. By convention, all the dev stack names start with a `wsdevstack`.
+To restart the WS, access AWS console (EC2 instances), find there a machine with a name that follows next pattern - `${DEVSTACKNAME}-wsNode` and terminate it (right-click on the node and choose in the menu). In couple minutes new machine will be restarted by the cluster. *Important*: you should know the ${DEVSTACKNAME} to accomplish this. By convention, all the dev stack names start with a `wsdevstack`.
 
 ### Other
 
 * Some strange issues can be resolved by simply running `npm cache clean` and trying again.
-* If you are having trouble with `npm install`, use the `-verbose` option to have a more detailed error log.
-* In case you have got an old dataset version instead of a new one, try to clean Redis cache `redis-cli FLUSHALL && redis-cli FLUSHDB`
+* If there is a trouble with `npm install`, use the `-verbose` option to have a more detailed error log.
+* In dataset version is outdated, try to clean Redis cache using following command: `redis-cli FLUSHALL && redis-cli FLUSHDB`
 
 See <https://github.com/Gapminder/waffle-server/issues> for more information about unusual problems.
