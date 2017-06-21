@@ -43,25 +43,25 @@ _Note: all notations that look like_ `${SOME_TEXT}` _- mean that this is a place
 
 ####  **GET** `/api/ddf/assets/${PATH_TO_DDF_DATASET_ASSET}`
 
-This route can be used for querying files from an assets directory under a particular dataset. So imagine we have a dataset hosted on the github under the **open-numbers** account - it's name is **ddf--gapminder--systema_globalis**. This dataset has a directory under the root called **assets** with has just a single file in it - **world-50m.json**. You want to fetch this files from dataset's **develop** branch.
+This route can be used for querying files from an assets directory under a particular dataset. So imagine we have a dataset hosted on the GitHub under the **open-numbers** account - its name is **ddf--gapminder--systema_globalis**. This dataset has a directory under the root called **assets** with has just a single file in it - **world-50m.json**. You want to fetch this files from dataset's **develop** branch.
 
-Next, let's assume that this dataset is imported into the Waffle Server and you want to request this *asset* from it. In order to do this you need to construct a following query:
+Next, let's assume that this dataset is imported into the Waffle Server and you want to request this *asset* from it. To do this you need to construct the following query:
 
 > https://import-waffle-server.gapminder.org/api/ddf/assets/open-numbers/ddf--gapminder--systema_globalis/develop/assets/world-50m.json
 
-In case if you want to fetch the same asset from a default dataset on the Waffle Server you need to change this query to:
+If you want to fetch the same asset from a default dataset on the Waffle Server, you need to change this query to:
 
 > https://import-waffle-server.gapminder.org/api/ddf/assets/default/assets/world-50m.json
 
-In this query we've replaced ***open-numbers/ddf--gapminder--systema_globalis/develop*** with a keyword ***default***.
+In this query we've replaced ***open-numbers/ddf--gapminder--systema_globalis/develop*** with a ***default*** keyword.
 
-*Important details*: When using a **default** dataset you cannot specify a branch but when using any other dataset other than **default** you must specify the branch under which the asset gets requested.
+*Important details*: When using a **default** dataset you cannot specify a branch but when using any dataset other than **default** you must specify the branch under which the asset gets requested.
 
-In case  you are requesting assets from *private* dataset - you must specify a `dataset_access_token` as a query parameter:
+If you are requesting assets from *private* dataset - you must specify a `dataset_access_token` as a query parameter:
 
 > https://import-waffle-server.gapminder.org/api/ddf/assets/open-numbers/ddf--gapminder--systema_globalis/develop/assets/world-50m.json?dataset_assess_token=YOUR_ACCESS_TOKEN
 
-Also you should know that assets get served only from [Waffle Server Threshing machine](https://github.com/Gapminder/waffle-server/wiki/Amazon-AWS-Waffle-Server-deployment#thrashing-machine) rather than whole Waffle Server cluster.
+Also, you should know that assets get served only from [Waffle Server Threshing machine](https://github.com/Gapminder/waffle-server/wiki/Amazon-AWS-Waffle-Server-deployment#thrashing-machine) rather than whole Waffle Server cluster.
 
 ### [DDFQL](https://docs.google.com/document/d/1olFm-XXjWxQ4LrTCfM42an6LbjbIgnt__V1DZxSmnuQ/edit#)
 
