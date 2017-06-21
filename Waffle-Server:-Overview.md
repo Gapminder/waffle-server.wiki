@@ -1,4 +1,4 @@
-![waffle-server bird's eye view](https://drive.google.com/file/d/0B2m6XuVji3jOMzVPRTA4UzFoM00/preview)
+![waffle-server bird's eye view](https://goo.gl/photos/MM9Ld1bAfAbrmY1i7)
 
 At the schema above we have multiple elements that collaborate with each other. Let's have a look at them a bit more closely:
 
