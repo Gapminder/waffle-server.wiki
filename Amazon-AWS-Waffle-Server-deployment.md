@@ -174,13 +174,14 @@ Thrashing Machine does share MongoDB database and Redis cache with Waffle Server
 
 So imagine that we've cloned WS repo and are currently in the project root folder, also we've created `MY_SETTINGS.txt` file which is filled with options described above. Now we have a strong reasons to deploy Waffle Server. To accomplish this you should:
 
-1. execute `./deployment/cf_scripts/awsecrops buildnpush MY_SETTINGS.txt`. 
+1. copy ssh secret and public keys (example: `dev` & `dev.pub`) to WS root directory
+2. execute `./deployment/cf_scripts/awsecrops buildnpush MY_SETTINGS.txt`. 
    - This will create a docker image from the codebase in the current directory and using its Dockerfile.
    - Then once finished - it'll push this image to ECS under the name specified in your `MY_SETTINGS.txt`.
-2. Once step 1 is finished you should execute `./deployment/cf_scripts/awstackops create_stack MY_SETTINGS.txt`. This command will do:
+3. Once step 1 is finished you should execute `./deployment/cf_scripts/awstackops create_stack MY_SETTINGS.txt`. This command will do:
    - It'll get `STACK_NAME` from settings file and send a `create stack` command to AWS along with other settings required for cluster creation.
-3. Once step 2 is done you should wait until stack is created. Apart from staring at the terminal, alternatively you can observe progress in [Amazon CloudFormation view](https://console.aws.amazon.com/cloudformation/home).
-4. Once step 3 is done we should turn our cluster into publicly available setup. For that to accomplish:
+4. Once step 2 is done you should wait until stack is created. Apart from staring at the terminal, alternatively you can observe progress in [Amazon CloudFormation view](https://console.aws.amazon.com/cloudformation/home).
+5. Once step 3 is done we should turn our cluster into publicly available setup. For that to accomplish:
    - Go to Amazon Dashboard with your EC2 instances. There you should copy two IPs:
      - From instance with the name created from this pattern: `${STACK_NAME}-wsLoadBalancer`.
      - From instance with the name created from this pattern: `${STACK_NAME}-wsThrashindMachine`.
