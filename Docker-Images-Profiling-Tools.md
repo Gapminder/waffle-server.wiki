@@ -8,7 +8,7 @@
 
 ### Examples of usage
 
-##### Htop 
+#### Htop 
 ```bash
 $ htop
 ```
@@ -21,7 +21,7 @@ Available flags:
 - -p --pid=PID,[,PID,PID...]  Show only the given PIDs
 - -v --version                Print version info
 
-##### Net-tools (netstat)
+#### Net-tools (netstat)
 To see what ports are open, run command
 ```bash
 $ netstat -nal
@@ -40,12 +40,12 @@ Active Internet connections (servers and established)
 $ netstat -l -a
 ```
 
-##### Nano 
+#### Nano 
 ```bash
 $ nano {FILE_NAME}
 ```
 
-##### Lsof 
+#### Lsof 
 ```bash
 $ lsof -i
 $ lsof -i :{PORT}
@@ -56,13 +56,13 @@ Available flags:
 - -P Do not resolve port names (list port number instead of its name).
 
 
-##### Df 
+#### Df 
 ```bash
 $ df -h 
 $ df --inodes
 ```
 
-##### Du 
+#### Du 
 ```bash
 $ du -h 
 $ du -sh
