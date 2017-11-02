@@ -1,4 +1,4 @@
-#### List of available tools inside docker images**
+#### List of available tools inside docker images
 
 - [Htop](http://hisham.hm/htop/)
 - Net-tools
@@ -7,7 +7,7 @@
 - [Lsof](https://en.wikipedia.org/wiki/Lsof)
 - Df, Du
 
-** Production SETTINGS file example
+** Production SETTINGS file example **
 
 ```bash
 export AWS_ACCESS_KEY_ID=AAAAAAAAAAAAAAAAAAAA
