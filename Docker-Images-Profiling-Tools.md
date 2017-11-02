@@ -2,7 +2,7 @@
 
 - [Htop](http://hisham.hm/htop/) - interactive process viewer
 - Net-tools - A collection of programs that form the base set of networking distribution for the Linux operating system. This package includes arp, hostname, ifconfig, ipmaddr, iptunnel, mii-tool, nameif, netstat, plipconfig, rarp, route and slattach.
-- [Nano](https://www.nano-editor.org/)
+- [Nano](https://www.nano-editor.org/) - Small and simple text editor
 - [Lsof](https://en.wikipedia.org/wiki/Lsof)
 - Df, Du
 
@@ -12,9 +12,16 @@
 ```bash
 $ htop
 ```
+Available flags:
+- -C --no-color               Use a monochrome color scheme
+- -d --delay=DELAY            Set the delay between updates, in tenths of seconds
+- -h --help                   Print this help screen
+- -s --sort-key=COLUMN        Sort by COLUMN (try --sort-key=help for a list)
+- -u --user=USERNAME          Show only processes of a given user
+- -p --pid=PID,[,PID,PID...]  Show only the given PIDs
+- -v --version                Print version info
 
 ###### Net-tools (netstat)
-
 To see what ports are open, run command
 ```bash
 $ netstat -nal
@@ -35,7 +42,7 @@ $ netstat -l -a
 
 ###### Nano 
 ```bash
-$ nano
+$ nano {FILE_NAME}
 ```
 
 ###### Lsof 
