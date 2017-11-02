@@ -13,7 +13,13 @@
 $ htop
 ```
 
-###### Net-tools
+###### Net-tools (netstat)
+
+To see what ports are open, run command
+```bashnetstat -nal
+and check on TCP and UDP ports in the listing. To see what processes are bound to what ports, run as root
+netstat -nalp
+
 
 ```bash
 $ netstat -A inet –program
