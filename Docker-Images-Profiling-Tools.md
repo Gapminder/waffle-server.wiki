@@ -50,3 +50,17 @@ $ nano {FILE_NAME}
 $ lsof -i
 $ lsof -i :{PORT}
 ```
+
+##### Df 
+```bash
+$ df -h 
+$ df --inodes
+```
+
+##### Du 
+```bash
+$ du -h 
+$ du -sh
+$ du -h --max-depth=1
+$ du -h | sort -n
+```
