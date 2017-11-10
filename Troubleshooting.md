@@ -192,6 +192,25 @@ It should look as follows:
 export DEFAULT_USER_PASSWORD="ENTER_YOUR_NEW_PASSWORD_HERE"
 ```
 
+### Could not read from remote repository.
+
+```
+Cloning into '.../ddf/Gapminder/ddf--pcbs--census/features/flattened'...
+ERROR: Repository not found.
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+```
+
+*Solution:*
+
+Add ssh key to you repository trusted ssh keys:
+
+```
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC5f3WGarfW3Cy207Vh8U0ouL4G5HmrxJyQfWIE5wWBALmLz0gkMOrmbOVwj324d9Lzjo7T5ue+21NhWskKah9dkbuHeO7FnLCR93LzhTH4c43KjDfEjttBlc6FNBysKQUOBwrO3Ze9zJiQ2/3c806WuYslpHr5wdvCO+6LPuy5ucGR3rQQZPUBZ3d1e6U80H+KuKTSplKfs0Jgs+Bl0YD4PG/zP0A8s1dO6DkIbiT1xy4ikcs4mmw79r7S/fPF0XDxTGvUT7y3IKfRdkfU9l8PUTmQiQme1pk0JUcWaMTA0VxcBIRpV6lFJJMW1IGaRys0CCSJnLOCSf87ImP+f1lcPdn6O+QyeSAzgsfchvnLvPt5i9//rHdCTu7f6thJV/rO0svopfaKYkMZiyZ46WcAMbJznx11cBlokOW+JvSCjUdRcSyw9uWDM20TdNkjLMEEC3R0qZ/6wmgG18a8dbNpHODUI29XILAX4npoA0cGrTaXbk8SbgOUvmEaEJhItTuNVY6MCy6o4PNBjx/igVqb47Kb9LRhOyxzZp40l+Y3skh3YuErGmR37m/aVUNo4/J5RKK3Ix072fl/hTbzqYpIROsv8YEELhq+y+65fIN7v09wsvxVNKQWCtqxG4SM5eQ6LeB6JVpWKLsZRtHNHHpvxZMeKFImZqjTJDn9KeKAwQ== dev@valor-software.com
+```
+
 ### `Waffle Server` hangs on `Import/Update dataset` process
 
 Currently importing/updating dataset is possible only via [CLI tool](https://github.com/Gapminder/waffle-server-import-cli). If import or update processes
