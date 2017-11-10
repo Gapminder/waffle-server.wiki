@@ -208,6 +208,16 @@ and the repository exists.
 Add github account `gapminderdeploy` to list of collaborators of your private repo
 
 
+### Сhange your WS-CLI version from x.x.x to y.y.y
+
+```
+* ERROR:  Please, change your WS-CLI version from x.x.x to y.y.y
+```
+
+*Solution:*
+
+Notice that you will need to redeploy WS with new version of WS-CLI. It means that you need to redeploy WS every time when version of WS-CLI was changed.
+
 ### `Waffle Server` hangs on `Import/Update dataset` process
 
 Currently importing/updating dataset is possible only via [CLI tool](https://github.com/Gapminder/waffle-server-import-cli). If import or update processes
