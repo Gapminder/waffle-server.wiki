@@ -11,8 +11,8 @@ This workflow describes how to add a private repo to WS and access it from vizab
 Generated Access Token :: 8245ddddd000011110000000000aaaaaa0000bbbbbccccc7
 -------------------------------------------------------------------------
 ```
-Use vizabi-ws-reader 2.1.0 or above
-When configuring the reader in vizabi model, add a property `dataset_access_token`, for example:
+Use vizabi-ws-reader 2.1.0 or above  
+When configuring the reader in vizabi model, add a property `dataset_access_token` and paste the value you copied earlier, for example:
 ```
 VIZABI_MODEL.data = {
   "reader": 'waffle',
