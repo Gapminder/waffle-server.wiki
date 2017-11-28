@@ -207,6 +207,11 @@ and the repository exists.
 
 Add github account `gapminderdeploy` to list of collaborators of your private repo
 
+### WS returns error in response when accessing data from private repo
+
+`You are not allowed to access data according to given query`
+
+Make sure you've added `dataset_access_token` in reader config. The token is generated for a certain dataset in WS CLI. Read more [here](https://github.com/Gapminder/waffle-server/wiki/Working-with-private-repos)
 
 ### Сhange your WS-CLI version from x.x.x to y.y.y
 
