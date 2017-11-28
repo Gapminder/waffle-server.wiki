@@ -18,6 +18,7 @@
   - [MongoDB](#mongodb)
   - [DEFAULT_USER_PASSWORD was not provided](#default_user_password-was-not-provided)
   - [`Waffle Server` hangs on `Import/Update dataset` process](#waffle-server-hangs-on-importupdate-dataset-process)
+  - [WS returns error in response when accessing data from private repo](#ws-returns-error-in-response-when-accessing-data-from-private-repo)
   - [WS has failed on AWS](#ws-has-failed-on-aws)
   - [Other](#other)
 
