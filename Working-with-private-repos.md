@@ -1,16 +1,18 @@
-Make a private Github repo
-Add Github account `gapminderdeploy` to the list of collaborators of your private repo
-Add your private Github repo in WS CLI
-When importing dataset choose "Private" in WS CLI
-Chose `Generate Access Token` in WS CLI, then chose the repo that was imported in the previous steps
-Copy the generated access token to clipboard
-```
--------------------------------------------------------------------------
+# Working with private repos
+This workflow describes how to add a private repo to WS and access it from vizabi
+
+1. Make a private Github repo
+1. Add Github account `gapminderdeploy` to the list of collaborators of your private repo
+1. Add your private Github repo in WS CLI
+1. When importing dataset choose "Private" in WS CLI
+1. Chose `Generate Access Token` in WS CLI, then chose the repo that was imported in the previous steps
+1. Copy the generated access token to clipboard
+```-------------------------------------------------------------------------
 Generated Access Token :: 8245ddddd000011110000000000aaaaaa0000bbbbbccccc7
 -------------------------------------------------------------------------
 ```
-
-When doing dataset configuration in vizabi, add a property `dataset_access_token`, for example:
+Use vizabi-ws-reader 2.1.0 or above
+When configuring the reader in vizabi model, add a property `dataset_access_token`, for example:
 ```
 VIZABI_MODEL.data = {
   "reader": 'waffle',
