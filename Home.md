@@ -13,4 +13,5 @@
 - [Translations import/update](https://github.com/Gapminder/waffle-server/wiki/Translations-import-update)
 - [Waffle Server: Overview](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server:-Overview)
 - [Docker Images Profiling Tools](https://github.com/Gapminder/waffle-server/wiki/Docker-Images-Profiling-Tools)
+- [Working with private repos](https://github.com/Gapminder/waffle-server/wiki/Working-with-private-repos)
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
