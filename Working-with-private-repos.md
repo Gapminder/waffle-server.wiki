@@ -22,3 +22,5 @@ VIZABI_MODEL.data = {
   "dataset_access_token": "8245ddddd000011110000000000aaaaaa0000bbbbbccccc7"
 };
 ```
+
+note: when importing the dataset into WS you can also chose to import it as private even though it's a public Github repo. In this case WS and WS-reader will also need to use dataset access token.
