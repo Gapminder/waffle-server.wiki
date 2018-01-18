@@ -22,7 +22,7 @@ ssh-add ~/.ssh/id_rsa
 cat ~/.ssh/id_rsa.pub
 ```
 
-03-prepare-ws-and-git-01.png
+![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/03-prepare-ws-and-git-01.png)
 
 <br><br>
 
@@ -36,7 +36,7 @@ _note: for obvious reasons this Github account should be given access to the dat
 
 * Open account settings
 
-03-prepare-ws-and-git-02.png
+![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/03-prepare-ws-and-git-02.png)
 
 * SSH and GPG keys
 
@@ -52,7 +52,7 @@ _note: for obvious reasons this Github account should be given access to the dat
 
 * See the result:
 
-03-prepare-ws-and-git-03.png
+![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/03-prepare-ws-and-git-03.png)
 
 <br><br>
 
