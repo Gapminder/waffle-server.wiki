@@ -13,7 +13,7 @@
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/01-setup-gcp-02.png)
 
 7. Enter your personal details and credit card (You have 300 $ in free google cloud credits, which is plenty to perform this tutorial and beyond. But you should keep track of when credits go down and you may start paying). Result:
-![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/01-setup-gcp-013.png)
+![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/01-setup-gcp-03.png)
 
 8. A new project should have been auto-created for you
 
