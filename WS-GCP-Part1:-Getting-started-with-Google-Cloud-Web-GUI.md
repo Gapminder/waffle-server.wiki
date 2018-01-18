@@ -8,7 +8,7 @@ This instruction explains how to get started with Google Cloud Web GUI. If you a
 
 <br><br>
 
-## Log in and agree with the terms of service
+## 1. Log in and agree with the terms of service
 
 * Go to https://cloud.google.com  
 
@@ -33,7 +33,7 @@ This instruction explains how to get started with Google Cloud Web GUI. If you a
 
 <br><br>
 
-## Check that you have a billable empty project
+## 3. Check that you have a billable empty project
 
 * A new project should have been auto-created for you
 
