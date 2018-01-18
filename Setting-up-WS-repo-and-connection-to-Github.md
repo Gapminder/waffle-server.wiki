@@ -95,4 +95,4 @@ cp ~/.ssh/id_rsa.pub //home/$USER/waffle-server/dev.pub
 
 <br><br>
 
-Next chapter: Deploy WS to GCP (https://github.com/Gapminder/waffle-server/wiki/GCP-Waffle-server-deployment)
+Next chapter: [Deploy WS to GCP](https://github.com/Gapminder/waffle-server/wiki/GCP-Waffle-server-deployment)
