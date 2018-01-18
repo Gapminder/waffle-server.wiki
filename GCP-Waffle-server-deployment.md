@@ -157,8 +157,8 @@ You can also find both addresses in Google Cloud web GUI: TM external ip is in C
 
 2. To test if the machines are up, open both IP’s in new browser tabs:
 
-<TM EXTERNAL IP>
-<LB EXTERNAL IP>
+`<TM EXTERNAL IP>`
+`<LB EXTERNAL IP>`
 
 Expected result for each would be:
 
@@ -168,9 +168,9 @@ If you have it then the machines are up and running.
 
 3. A more elaborate test is the following. Go to these links:  
 
-http://<TM EXTERNAL IP>/api/ddf/assets/my-dataset/assets/world-50m.json
+http://`<TM EXTERNAL IP>`/api/ddf/assets/my-dataset/assets/world-50m.json
 
-http://<LB EXTERNAL IP>/api/ddf/ql/?_select_key@=concept;&value@=concept/_type;;&from=concepts&where_;&language=en&dataset=my-dataset
+http://`<LB EXTERNAL IP>`/api/ddf/ql/?_select_key@=concept;&value@=concept/_type;;&from=concepts&where_;&language=en&dataset=my-dataset
 
 The expected response for each is the following:
 {"success":false,"message":"Dataset with given name was not found"}
