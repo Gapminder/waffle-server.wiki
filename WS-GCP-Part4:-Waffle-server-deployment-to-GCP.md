@@ -1,11 +1,11 @@
+WARNING! This article may change without notice since both GCP and Waffle Server are in active development
+
 This instruction will help you to deploy Waffle Server into Google Cloud  
 Be sure you've followed the previous chapters:
 
-Set up Google Cloud Web GUI  
-
-Prepare a deploy virtual machine (VM), which will be used to manage the deployment  
-
-[Setting up WS repo and connection to Github](https://github.com/Gapminder/waffle-server/wiki/Setting-up-WS-repo-and-connection-to-Github)
+- [WS GCP Part1: Getting started with Google Cloud Web GUI](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part1:-Getting-started-with-Google-Cloud-Web-GUI) 
+- [WS GCP Part2: Prepare a deploy virtual machine (VM)](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part2:-Prepare-a-deploy-virtual-machine-(VM))
+- [WS GCP Part3: Setting up WS repo and connection to Github](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part3:-Setting-up-WS-repo-and-connection-to-Github)
 
 <br><br>
 
