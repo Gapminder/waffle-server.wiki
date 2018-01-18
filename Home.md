@@ -1,6 +1,19 @@
+## User's guide
+
+### Deploying Waffle Server to Google Cloud
+
+- [WS GCP Part1: Getting started with Google Cloud Web GUI](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part1:-Getting-started-with-Google-Cloud-Web-GUI) 
+- [WS GCP Part2: Prepare a deploy virtual machine (VM)](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part2:-Prepare-a-deploy-virtual-machine-(VM))
+- [WS GCP Part3: Setting up WS repo and connection to Github](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part3:-Setting-up-WS-repo-and-connection-to-Github)
+- [WS GCP Part4: Waffle server deployment to GCP](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part4:-Waffle-server-deployment-to-GCP)
+
+### Private datasets
+
+- [Working with private repos](https://github.com/Gapminder/waffle-server/wiki/Working-with-private-repos)
+
+## Developer's guide
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
 
 - [Internal Data Model](https://github.com/Gapminder/waffle-server/wiki/Internal-data-model)
 - [Logger (logging level and transports)](https://github.com/Gapminder/waffle-server/wiki/Logger-(logging-level-and-transports))
@@ -13,10 +26,5 @@
 - [Translations import/update](https://github.com/Gapminder/waffle-server/wiki/Translations-import-update)
 - [Waffle Server: Overview](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server:-Overview)
 - [Docker Images Profiling Tools](https://github.com/Gapminder/waffle-server/wiki/Docker-Images-Profiling-Tools)
-- [Working with private repos](https://github.com/Gapminder/waffle-server/wiki/Working-with-private-repos)
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-User's guide: setting up WS and deploying it to Google Cloud
-- [WS GCP Part2: Prepare a deploy virtual machine (VM)](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part2:-Prepare-a-deploy-virtual-machine-(VM))
-- [WS GCP Part3: Setting up WS repo and connection to Github](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part3:-Setting-up-WS-repo-and-connection-to-Github)
-- [WS GCP Part4: Waffle server deployment to GCP](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part4:-Waffle-server-deployment-to-GCP)
