@@ -162,7 +162,7 @@ You can also find both addresses in Google Cloud web GUI: TM external ip is in C
 
 Expected result for each would be:
 
-![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/05-check-result-01.png)
+![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/05-check-reault-01.png)
 
 If you have it then the machines are up and running.
 
