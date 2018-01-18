@@ -64,11 +64,61 @@ _note: if you get permissions error, run `sudo chown -R $USER ~/.config/`_
 
 * Example: umbrella-ws1-test (compare with the example in the config JSON given above)
 
-Check that you succeeded: 
+* Check that you have succeeded. Run `gcloud config list`
+
+The result should contain your Google account used in GCP and your project name with `-test` in the end  
+
+![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/04-deploy-01.png)
+
+***
+
+4. Set billing account for the new project
+
+* Return to online Google cloud GUI
+
+* Press on the project selector, then manage resources, refresh the page 
+
+<span><img src="https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/04-deploy-02.png" height="100"></span>
+<span><img src="https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/04-deploy-03.png" height="100"></span>
+
+* Click on the new project umbrella-ws1-test (or whatever your project name was)
+
+* Go to Menu > Billing and press [Link a billing account], press [SET ACCOUNT]
+
+<img src="https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/04-deploy-04.png" height="200">
+
+* You should now have 2 projects linked in your billing page
+
+<img src="https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/04-deploy-05.png" height="300">
+
+***
+
+6. Enable the necessary APIs for your project 
+
+* Go to Menu > APIs and services, then Library
+
+* Check that the correct project name is displayed in the top bar.
+
+* Search and enable the following APIs. Confirm “Enable billing” if needed. 
+
+    - Container registry API
+    - Google Kubernetes Engine API
+    - Logging API (Stackdriver)
+    - Google Compute Engine API (if not already)
+
+* Give it a minute to spin up
+
+***
+
+7. Run the deploy script
+
+Return to the terminal again
+
 ```
-gcloud config list
+cd //home/$USER/waffle-server
+npm run deploy:test
 ```
 
-The result should contain your Google account used in GCP and your project name with `-test` in the end
-![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/04-deploy-01.png)
+note: the deploy takes about 15 minutes, when it doesn’t crash  
+note: if this deploy fails at some point and you need to do it again, you need to first clean up the mess (but don’t do it yet). You do that by running the "unpublish" script `VERSION=2.12.2 NODE_ENV=test npm run unpublish`. Here `test` is your environment name, version you can look up by running `cat package.json`
 
