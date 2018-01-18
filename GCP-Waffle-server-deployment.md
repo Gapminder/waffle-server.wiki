@@ -138,41 +138,38 @@ _note: if this deploy fails at some point and you need to do it again, you need 
 
 8. Checking the deploy results
 
-1. The deploy should result in two IP-addresses: one for threshing machine (TM), one for load balancer (LB)
+* The deploy should result in two IP-addresses: one for threshing machine (TM), one for load balancer (LB). Note them down!
+
 ```
 RESULTS:
  TM: <TM EXTERNAL IP>
  LB: <LB EXTERNAL IP> 
 ```
 
-Note these down!
+_note: TM is used to import datasets and serve assets, like maps. LB is used to serve DDF data_
 
-TM is used to import datasets and serve assets, like maps. LB is used to serve DDF data
+_note: Sometimes the deploy ends with null for LB address. In this case wait a minute after deploy has finished and execute the latest command from the log: `kubectl get service test-lb-2-12-2 --output=json`. The IP will be in one of the objects below_
 
-Sometimes the deploy ends with null for LB address. In this case wait a minute after deploy has finished and execute the latest command from the log: `kubectl get service test-lb-2-12-2 --output=json`
+* You can also find both addresses in Google Cloud web GUI: TM external ip is in Compute engine, at the instance with "tm" in it. LB external ip is in Kubernates engine —> Discovery and LB, under “Endpoints”
 
-The IP will be in one of the objects below.
+* To test if the machines are up, open both IP’s in new browser tabs:
 
-You can also find both addresses in Google Cloud web GUI: TM external ip is in Compute engine, at the instance with "tm" in it. LB external ip is in Kubernates engine —> Discovery and LB, under “Endpoints”
-
-2. To test if the machines are up, open both IP’s in new browser tabs:
-
-`<TM EXTERNAL IP>`
+`<TM EXTERNAL IP>`  
 `<LB EXTERNAL IP>`
 
 Expected result for each would be:
 
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/05-check-reault-01.png)
 
-If you have it then the machines are up and running.
+If you have it, then you know the machines are up and running.
 
-3. A more elaborate test is the following. Go to these links:  
+* A more elaborate test is the following. Go to these links:  
 
 http://`<TM EXTERNAL IP>`/api/ddf/assets/my-dataset/assets/world-50m.json
 
 http://`<LB EXTERNAL IP>`/api/ddf/ql/?_select_key@=concept;&value@=concept/_type;;&from=concepts&where_;&language=en&dataset=my-dataset
 
-The expected response for each is the following:
+The expected response for each is the following:  
 {"success":false,"message":"Dataset with given name was not found"}
 
-This means WS is working, but the dataset you're looking for isn't imported. Proceed to uploading a dataset:
+This means WS is working, but the dataset you're looking for isn't imported. Proceed to installing a client ws-cli and uploading a dataset.
