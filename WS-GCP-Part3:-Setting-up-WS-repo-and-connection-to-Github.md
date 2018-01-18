@@ -1,10 +1,11 @@
+WARNING! This article may change without notice since both GCP and Waffle Server are in active development
+
 This instruction explains how to create SSH keys for Waffle Server and register them in Github. This is needed, because WS has to fetch data repos from Github, both private and public ones. The operations below are to be performed on what we call a `deploy VM` — a machine with all the environment needed to manage GCP waffle server.
 
 See previous chapters:
 
-Set up Google Cloud Web GUI
-
-Prepare a deploy virtual machine (VM), which will be used to manage the deployment
+- [WS GCP Part1: Getting started with Google Cloud Web GUI](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part1:-Getting-started-with-Google-Cloud-Web-GUI) 
+- [WS GCP Part2: Prepare a deploy virtual machine (VM)](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part2:-Prepare-a-deploy-virtual-machine-(VM))
 
 <br><br>
 
@@ -95,4 +96,4 @@ cp ~/.ssh/id_rsa.pub //home/$USER/waffle-server/dev.pub
 
 <br><br>
 
-Next chapter: [Deploy WS to GCP](https://github.com/Gapminder/waffle-server/wiki/GCP-Waffle-server-deployment)
+Next chapter: [WS GCP Part4: Waffle server deployment to GCP](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part4:-Waffle-server-deployment-to-GCP)
