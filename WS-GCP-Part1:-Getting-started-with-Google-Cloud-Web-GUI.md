@@ -8,26 +8,36 @@ This instruction explains how to get started with Google Cloud Web GUI. If you a
 
 <br><br>
 
-1. Go to https://cloud.google.com  
+## Log in and agree with the terms of service
 
-2. Press top right on a user's image - add new account  
+* Go to https://cloud.google.com  
 
-3. Sign up with your existing account (it’s quicker) or create a new one. For real deployments we advise creating a dedicated company account, in this tutorial we will use deploy@umbrella.com
+* Press top right on a user's image - add new account  
 
-4. Press [CONSOLE] in top right
+* Sign up with your existing account (it’s quicker) or create a new one. For real deployments we advise creating a dedicated company account, in this tutorial we will use deploy@umbrella.com
 
-5. Agree with terms of service as shown (this is important, without this the project won’t get created)
+* Press [CONSOLE] in top right
+
+* Agree with terms of service as shown (this is important, without this the project won’t get created)
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/01-setup-gcp-01.png)
 
-6. Press SIGN UP FOR FREE TRIAL in top right. Agree to the terms of service as shown 
+<br><br>
+
+## 2. Start the free trial
+
+* Press SIGN UP FOR FREE TRIAL in top right. Agree to the terms of service as shown 
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/01-setup-gcp-02.png)
 
-7. Enter your personal details and credit card (You have 300 $ in free google cloud credits, which is plenty to perform this tutorial and beyond. But you should keep track of when credits go down and you may start paying). Result:
+* Enter your personal details and credit card (You have 300 $ in free google cloud credits, which is plenty to perform this tutorial and beyond. But you should keep track of when credits go down and you may start paying). Result:
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/01-setup-gcp-03.png)
 
-8. A new project should have been auto-created for you
+<br><br>
 
-9. Go to billing — see “My First Project” should be connected to billing account
+## Check that you have a billable empty project
+
+* A new project should have been auto-created for you
+
+* Go to billing — see “My First Project” should be connected to billing account
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/01-setup-gcp-04.png)
 
 <br><br>
