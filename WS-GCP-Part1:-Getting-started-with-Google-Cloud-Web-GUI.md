@@ -1,4 +1,12 @@
-This tutorial explains how to get started with Google Cloud Web GUI. If you are already using google cloud, feel free to skip it and go to the next part.
+WARNING! This article may change without notice since both GCP and Waffle Server are in active development
+
+This instruction explains how to get started with Google Cloud Web GUI. If you are already using google cloud, feel free to skip it and jump to the next parts:
+
+- [WS GCP Part2: Prepare a deploy virtual machine (VM)](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part2:-Prepare-a-deploy-virtual-machine-(VM))
+- [WS GCP Part3: Setting up WS repo and connection to Github](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part3:-Setting-up-WS-repo-and-connection-to-Github)
+- [WS GCP Part4: Waffle server deployment to GCP](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part4:-Waffle-server-deployment-to-GCP)
+
+<br><br>
 
 1. Go to https://cloud.google.com  
 
@@ -21,3 +29,7 @@ This tutorial explains how to get started with Google Cloud Web GUI. If you are 
 
 9. Go to billing — see “My First Project” should be connected to billing account
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/01-setup-gcp-04.png)
+
+<br><br>
+
+Next part: [WS GCP Part2: Prepare a deploy virtual machine (VM)](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part2:-Prepare-a-deploy-virtual-machine-(VM))
