@@ -10,6 +10,7 @@
 - [Waffle Server release](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-release)
 - [Waffle Server support of DDF](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server-support-of-DDF)
 - [Amazon AWS Waffle Server deployment](https://github.com/Gapminder/waffle-server/wiki/Amazon-AWS-Waffle-Server-deployment)
+- [GCP Waffle Server deployment](https://github.com/Gapminder/waffle-server/wiki/GCP-Waffle-server-deployment)
 - [Translations import/update](https://github.com/Gapminder/waffle-server/wiki/Translations-import-update)
 - [Waffle Server: Overview](https://github.com/Gapminder/waffle-server/wiki/Waffle-Server:-Overview)
 - [Docker Images Profiling Tools](https://github.com/Gapminder/waffle-server/wiki/Docker-Images-Profiling-Tools)
