@@ -1,3 +1,5 @@
+This tutorial explains how to get started with Google Cloud Web GUI. If you are already using google cloud, feel free to skip it and go to the next part.
+
 1. Go to https://cloud.google.com  
 
 2. Press top right on a user's image - add new account  
