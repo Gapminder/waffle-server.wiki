@@ -1,4 +1,4 @@
-This instruction will help you to deploy Waffle Server into Google Cloud
+This instruction will help you to deploy Waffle Server into Google Cloud  
 Be sure you've followed the previous chapters:
 
 Set up Google Cloud Web GUI  
