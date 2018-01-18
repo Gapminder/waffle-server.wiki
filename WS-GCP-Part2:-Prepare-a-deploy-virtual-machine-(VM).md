@@ -6,7 +6,7 @@ This instruction describes setting up a deploy virtual machine (VM), which will 
 
 <br><br>
 
-1. Create a deploy VM
+## 1. Create a deploy VM
 
 * Go to Google Cloud Web GUI
 
@@ -34,7 +34,7 @@ This instruction describes setting up a deploy virtual machine (VM), which will 
 
 <br><br>
 
-2. Install all needed software on a fresh Ubuntu instance you've just created
+## 2. Install all needed software on a fresh Ubuntu instance you've just created
 
 * Create a file in your home dir, make it executable, start editing:
 
@@ -84,7 +84,7 @@ kubectl version
 
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/02-setup-deployvm-04.png)
 
-3. Give yourself lots of permissions and restart the VM
+## 3. Give yourself lots of permissions and restart the VM
 ```sh
 sudo usermod -a -G docker $USER
 sudo chmod -R 777 ~/.config/
