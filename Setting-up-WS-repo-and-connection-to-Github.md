@@ -2,7 +2,7 @@ This instruction explains how to create SSH keys for Waffle Server and register 
 
 <br><br>
 
-## 1. Create a pair of ssh keys following the commands below [more info](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+## 1. Create a pair of ssh keys following the commands below (more info)(https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
 * Generate a key pair (replace the email with your google cloud account email)
 
