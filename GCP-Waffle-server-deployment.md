@@ -2,12 +2,15 @@ Set up Google Cloud Web GUI
 Prepare a deploy virtual machine (VM), which will be used to manage the deployment  
 Prepare Waffle server code and set up connection with git  
 
+<br><br>
+
 # Configure the new project and deploy  
-1. Decide on an environment you want to deploy to. The possible values are `dev`, `test`, `prod`. Here we will use `test` as example.  
+## 1. Decide on an environment you want to deploy to.  
+The possible values are `dev`, `test`, `prod`. Here we will use `test` as example.  
 
-***
+<br><br>
 
-2. Create a config file for `test` environment
+## 2. Create a config file for `test` environment
 
 ```sh
 touch deployment/gcp_scripts/settings_gapminder_test.json
@@ -38,9 +41,9 @@ Paste the following config into the file and replace <PARAMETERS> as instructed:
 ```
 Exit and save the file (Ctrl + X, then Y, then Enter)
 
-***
+<br><br>
 
-3. Initialise google cloud SDK:
+## 3. Initialise google cloud SDK:
 ```sh
 gcloud init
 ```
@@ -70,9 +73,9 @@ The result should contain your Google account used in GCP and your project name 
 
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/04-deploy-01.png)
 
-***
+<br><br>
 
-4. Set billing account for the new project
+## 4. Set billing account for the new project
 
 * Return to online Google cloud GUI
 
@@ -91,9 +94,9 @@ The result should contain your Google account used in GCP and your project name 
 
 <img src="https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/04-deploy-05.png" height="300">
 
-***
+<br><br>
 
-6. Enable the necessary APIs for your project 
+## 5. Enable the necessary APIs for your project 
 
 * Go to Menu > APIs and services, then Library
 
@@ -108,9 +111,9 @@ The result should contain your Google account used in GCP and your project name 
 
 * Give it a minute to spin up
 
-***
+<br><br>
 
-7. Run the deploy script
+## 6. Run the deploy script
 
 Return to the terminal again
 
@@ -134,9 +137,9 @@ _note: if this deploy fails at some point and you need to do it again, you need 
 
 * Deploy process may crash if the billing is not connected or if the APIs are not enabled. Check if you have properly done steps 5 and 6
 
-***
+<br><br>
 
-8. Checking the deploy results
+## 7. Checking the deploy results
 
 * The deploy should result in two IP-addresses: one for threshing machine (TM), one for load balancer (LB). Note them down!
 
