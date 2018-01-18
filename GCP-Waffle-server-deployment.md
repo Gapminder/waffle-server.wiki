@@ -3,7 +3,7 @@ Prepare a deploy virtual machine (VM), which will be used to manage the deployme
 Prepare Waffle server code and set up connection with git  
 
 # Configure the new project and deploy  
-1. Chose an environment you want to deploy to. The possible values are `dev`, `test`, `prod`. Here we will use `test` as example.  
+1. Decide on an environment you want to deploy to. The possible values are `dev`, `test`, `prod`. Here we will use `test` as example.  
 
 ***
 
@@ -119,6 +119,60 @@ cd //home/$USER/waffle-server
 npm run deploy:test
 ```
 
-note: the deploy takes about 15 minutes, when it doesn’t crash  
-note: if this deploy fails at some point and you need to do it again, you need to first clean up the mess (but don’t do it yet). You do that by running the "unpublish" script `VERSION=2.12.2 NODE_ENV=test npm run unpublish`. Here `test` is your environment name, version you can look up by running `cat package.json`
+_note: the deploy takes about 15 minutes, when it doesn’t crash_  
+_note: if this deploy fails at some point and you need to do it again, you need to first clean up the mess (but don’t do it yet). You do that by running the "unpublish" script `VERSION=2.12.2 NODE_ENV=test npm run unpublish`. Here `test` is your environment name, version you can look up by running `cat package.json`_  
 
+**Troubleshooting**
+
+* Some red lines are ok during deploy script  
+
+* If no docker permission, run `sudo usermod -a -G docker $USER`, then `sudo reboot`, then run unpublish script, then try to deploy again. It is important to completely log out and log back in again or restart the system after usermod.
+
+* If you get error after a command but then you run the same command from what you see in the terminal history and you get a nice response (see example below), then it’s a timing issue. Unpublish and try again.
+
+![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/04-deploy-07.png)
+
+* Deploy process may crash if the billing is not connected or if the APIs are not enabled. Check if you have properly done steps 5 and 6
+
+***
+
+8. Checking the deploy results
+
+1. The deploy should result in two IP-addresses: one for threshing machine (TM), one for load balancer (LB)
+```
+RESULTS:
+ TM: <TM EXTERNAL IP>
+ LB: <LB EXTERNAL IP> 
+```
+
+Note these down!
+
+TM is used to import datasets and serve assets, like maps. LB is used to serve DDF data
+
+Sometimes the deploy ends with null for LB address. In this case wait a minute after deploy has finished and execute the latest command from the log: `kubectl get service test-lb-2-12-2 --output=json`
+
+The IP will be in one of the objects below.
+
+You can also find both addresses in Google Cloud web GUI: TM external ip is in Compute engine, at the instance with "tm" in it. LB external ip is in Kubernates engine —> Discovery and LB, under “Endpoints”
+
+2. To test if the machines are up, open both IP’s in new browser tabs:
+
+<TM EXTERNAL IP>
+<LB EXTERNAL IP>
+
+Expected result for each would be:
+
+![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/05-check-results-01.png)
+
+If you have it then the machines are up and running.
+
+3. A more elaborate test is the following. Go to these links:  
+
+http://<TM EXTERNAL IP>/api/ddf/assets/my-dataset/assets/world-50m.json
+
+http://<LB EXTERNAL IP>/api/ddf/ql/?_select_key@=concept;&value@=concept/_type;;&from=concepts&where_;&language=en&dataset=my-dataset
+
+The expected response for each is the following:
+{"success":false,"message":"Dataset with given name was not found"}
+
+This means WS is working, but the dataset you're looking for isn't imported. Proceed to uploading a dataset:
