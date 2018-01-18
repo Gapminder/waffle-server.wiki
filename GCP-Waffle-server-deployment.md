@@ -9,7 +9,6 @@ Prepare a deploy virtual machine (VM), which will be used to manage the deployme
 
 <br><br>
 
-# Configure the new project and deploy  
 ## 1. Decide on an environment you want to deploy to.  
 The possible values are `dev`, `test`, `prod`. Here we will use `test` as example.  
 
