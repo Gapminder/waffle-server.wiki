@@ -1,6 +1,8 @@
-This instruction describes setting up a deploy virtual machine (VM), which will be used to manage the deployment of WS to GCP. Be sure you have followed the previous chapter
+WARNING! This article may change without notice since both GCP and Waffle Server are in active development
 
-Set up Google Cloud Web GUI
+This instruction describes setting up a deploy virtual machine (VM), which will be used to manage the deployment of WS to GCP. Be sure you have followed the previous chapter:
+
+[WS GCP Part1: Getting started with Google Cloud Web GUI](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part1:-Getting-started-with-Google-Cloud-Web-GUI) 
 
 <br><br>
 
@@ -93,4 +95,6 @@ sudo reboot
 
 * Press [Reconnect] (or reconnect from the Google cloud web GUI)
 
- 
+<br><br>
+
+Next part: [WS GCP Part3: Setting up WS repo and connection to Github](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part3:-Setting-up-WS-repo-and-connection-to-Github)
