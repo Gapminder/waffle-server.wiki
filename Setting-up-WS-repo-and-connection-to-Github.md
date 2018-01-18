@@ -1,4 +1,10 @@
-This instruction explains how to create SSH keys for Waffle Server and register them in Github. This is needed, because WS needs to fetch data repos from Github, both private and public ones.
+This instruction explains how to create SSH keys for Waffle Server and register them in Github. This is needed, because WS has to fetch data repos from Github, both private and public ones. The operations below are to be performed on what we call a `deploy VM` — a machine with all the environment needed to manage GCP waffle server.
+
+See previous chapters:
+
+Set up Google Cloud Web GUI
+
+Prepare a deploy virtual machine (VM), which will be used to manage the deployment
 
 <br><br>
 
@@ -14,7 +20,7 @@ ssh-keygen -t rsa -b 4096 -C "deploy@umbrella.com"
 
 * You can leave passphrase empty: [Press enter twice]
 
-* Add the generated key your local SSH key agent and print the public key:
+* Add the generated result to your local SSH key agent and print the public key:
 
 ```
 eval "$(ssh-agent -s)"
@@ -42,7 +48,7 @@ _note: for obvious reasons this Github account should be given access to the dat
 
 * Press [New SSH Key]
 
-* Write a title: WS deploy from Google Cloud
+* Write a title, something like "WS deploy from Google Cloud"
 
 * Paste the SSH key from the Google Cloud window to the SSH key text field
 
@@ -58,7 +64,7 @@ _note: for obvious reasons this Github account should be given access to the dat
 
 ## 3. Clone waffle server
 
-* Go back to the Google Cloud Command Line.
+* Go back to the deploy VM command line
 
 ```
 cd //home/$USER
