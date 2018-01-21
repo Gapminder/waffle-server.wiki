@@ -7,6 +7,7 @@
 - [WS GCP Part3: Setting up WS repo and connection to Github](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part3:-Setting-up-WS-repo-and-connection-to-Github)
 - [WS GCP Part4: Waffle server deployment to GCP](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part4:-Waffle-server-deployment-to-GCP)
 - [WS GCP Part5: Installing ws cli and importing datasets](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part5:-Installing-ws-cli-and-importing-datasets)
+- [WS GCP Part6: Teseting Waffle Server data responses](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part6:-Teseting-Waffle-Server-data-responses)
 
 ### Private datasets
 
