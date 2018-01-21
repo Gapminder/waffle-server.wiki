@@ -28,7 +28,7 @@ This instruction will help you to test how your Waffle Server responds to data r
 
 ## 3. Testing DDFQL responses
 
-* Try this request in your browser: http://<LB EXTERNAL IP>/api/ddf/ql/?_language=en&from=entities&select_key@=geo;&value@=name;;;;&dataset=open-numbers%252Fddf--gapminder--systema/_globalis%2523master
+* Try this request in your browser: `http://<LB EXTERNAL IP>/api/ddf/ql/?_language=en&from=entities&select_key@=geo;&value@=name;;;;&dataset=open-numbers%252Fddf--gapminder--systema/_globalis%2523master`
 
 * This should return a list of countries
 
