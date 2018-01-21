@@ -22,14 +22,16 @@ This instruction will help you to test how your Waffle Server responds to data r
 
 * Try this request in your browser: `http://<TM EXTERNAL IP>/api/ddf/assets/open-numbers/ddf--gapminder--systema_globalis/master/assets/world-50m.json`
 
-* This should download a file world-50m.json with a world map
+* This should download a file world-50m.json with a world map [like this](https://waffle-server-dev.gapminderdev.org/api/ddf/assets/open-numbers/ddf--gapminder--systema_globalis/master/assets/world-50m.json)
 
 <br><br>
 
-## 3. Testing DDFQL responses
+## 3. Testing DDFQL responses 
 
-* Try this request in your browser: `http://<LB EXTERNAL IP>/api/ddf/ql/?_language=en&from=entities&select_key@=geo;&value@=name;;;;&dataset=open-numbers%252Fddf--gapminder--systema/_globalis%2523master`
+* Try this request in your browser: `http://<LB EXTERNAL IP>/api/ddf/ql/?_from=entities&select_key@=geo;&value@=name;;;;&dataset=open-numbers%252Fddf--gapminder--systema/_globalis%2523master`
 
 * This should return a list of countries
 
 ![](https://raw.githubusercontent.com/Gapminder/waffle-server/master/docs/images/05-check-reault-02.png)
+
+[like this](https://waffle-server-dev.gapminderdev.org/api/ddf/ql/?_from=entities&select_key@=geo;&value@=name;;;;&dataset=open-numbers%252Fddf--gapminder--systema/_globalis%2523master)
