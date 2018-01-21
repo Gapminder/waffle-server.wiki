@@ -28,11 +28,15 @@ Start ws-cli:
 ws-cli
 ```
 
+<br><br>
+
 ## 2. Log in to your WS instance from the client
 
 * Pick an option "Add new endpoint" — it has to be in a form like `http://35.197.234.86`, with http possibly https in the front and no slash in the end. [<TM EXTERNAL IP>](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part4:-Waffle-server-deployment-to-GCP#7-checking-the-deploy-results) of the WS installation is used, or alternatively, a DNS name, pointing to that IP via Cloudflare or such
 
 * Pick option "Select from the List", chose the one you've entered in the above step, enter login dev@gapminder.org (hardcoded by now) and password (you have specified this password in WS configs before deploy. See [here](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part4:-Waffle-server-deployment-to-GCP#2-create-a-config-file-for-test-environment))
+
+<br><br>
 
 ## 3. Register and import a repository
 
