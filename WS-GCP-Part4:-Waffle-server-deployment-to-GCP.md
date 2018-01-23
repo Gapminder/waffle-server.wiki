@@ -36,11 +36,7 @@ Paste the following config into the file and replace <PARAMETERS> as instructed:
   "DEFAULT_USER_PASSWORD": "<ENTER PASSWORD YOU WILL LATER USE TO IMPORT DATASET, like 123456>",
   "PATH_TO_DDF_REPOSITORIES": "ddf",
   "NEW_RELIC_LICENSE_KEY": "",
-  "LOGS_SYNC_DISABLED": true,
-  "INFLUXDB_HOST": "http://waffle-server-monitoring.gapminderdev.org:8086",
-  "INFLUXDB_DATABASE_NAME": "telegraf",
-  "INFLUXDB_USER": "gapminderdev",
-  "INFLUXDB_PASSWORD": ""
+  "LOGS_SYNC_DISABLED": true
 }
 ```
 Exit and save the file (Ctrl + X, then Y, then Enter)
