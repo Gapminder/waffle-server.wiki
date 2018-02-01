@@ -11,3 +11,4 @@ So it will be easy to describe what kind of features WS cannot infer from DDF da
 - Key columns for Concepts/Entities (concept_type, domain, is--) should be changed only when we reimport dataset. Don't consider on the incremental update. As a temporary solution, you could change the name of the columns everywhere you need. During the incremental update process, only those lines are counted which had been changed in a commit on the GitHub.
 - Neither Concept nor Entity could have the same names (due to DDFQL reason)
 - `select.key` should consist only concepts from different Domains
+- WS does not support measure filter applying for the row
