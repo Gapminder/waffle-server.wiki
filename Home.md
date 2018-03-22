@@ -9,6 +9,10 @@
 - [WS GCP Part5: Installing ws cli and importing datasets](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part5:-Installing-ws-cli-and-importing-datasets)
 - [WS GCP Part6: Teseting Waffle Server data responses](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part6:-Teseting-Waffle-Server-data-responses)
 
+### Deploying for high loads
+
+- [Deploying WS with a replicated Mongo database to Google Cloud](https://github.com/Gapminder/waffle-server/wiki/WS-GCP-Part6:-Teseting-Waffle-Server-data-responses)
+
 ### Private datasets
 
 - [Working with private repos](https://github.com/Gapminder/waffle-server/wiki/Working-with-private-repos)
